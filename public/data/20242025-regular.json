@@ -1,0 +1,4638 @@
+{
+  "seasonId": "20242025",
+  "label": "2024–25 regular season (NHL API)",
+  "weeks": [
+    {
+      "isoWeek": "2024-W40",
+      "label": "Week of Sep 30 – Oct 6, 2024",
+      "players": [
+        {
+          "playerId": "8481032",
+          "name": "P. Cotter",
+          "team": "NJD",
+          "points": 3,
+          "rank": 1,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8480192",
+          "name": "J. Kovacevic",
+          "team": "NJD",
+          "points": 2,
+          "rank": 2,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8476474",
+          "name": "S. Noesen",
+          "team": "NJD",
+          "points": 2,
+          "rank": 3,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 2,
+          "rank": 4,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8479414",
+          "name": "N. Bastian",
+          "team": "NJD",
+          "points": 2,
+          "rank": 5,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8480002",
+          "name": "N. Hischier",
+          "team": "NJD",
+          "points": 1,
+          "rank": 6,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8482671",
+          "name": "O. Power",
+          "team": "BUF",
+          "points": 1,
+          "rank": 7,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8483429",
+          "name": "S. Casey",
+          "team": "NJD",
+          "points": 1,
+          "rank": 8,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8478414",
+          "name": "T. Meier",
+          "team": "NJD",
+          "points": 1,
+          "rank": 9,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8479420",
+          "name": "T. Thompson",
+          "team": "BUF",
+          "points": 1,
+          "rank": 10,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8477949",
+          "name": "A. Tuch",
+          "team": "BUF",
+          "points": 1,
+          "rank": 11,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8481524",
+          "name": "B. Byram",
+          "team": "BUF",
+          "points": 1,
+          "rank": 12,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8482110",
+          "name": "D. Mercer",
+          "team": "NJD",
+          "points": 1,
+          "rank": 13,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8475287",
+          "name": "E. Haula",
+          "team": "NJD",
+          "points": 1,
+          "rank": 14,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 1,
+          "rank": 15,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8478413",
+          "name": "J. Greenway",
+          "team": "BUF",
+          "points": 1,
+          "rank": 16,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8482175",
+          "name": "J. Peterka",
+          "team": "BUF",
+          "points": 1,
+          "rank": 17,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8478399",
+          "name": "J. Siegenthaler",
+          "team": "NJD",
+          "points": 1,
+          "rank": 18,
+          "rankDelta": null
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W41",
+      "label": "Week of Oct 7 – Oct 13, 2024",
+      "players": [
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 7,
+          "rank": 1,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 6,
+          "rank": 2,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8479343",
+          "name": "C. Keller",
+          "team": "UTA",
+          "points": 6,
+          "rank": 3,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8477964",
+          "name": "I. Barbashev",
+          "team": "VGK",
+          "points": 6,
+          "rank": 4,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8479385",
+          "name": "J. Kyrou",
+          "team": "STL",
+          "points": 6,
+          "rank": 5,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8475913",
+          "name": "M. Stone",
+          "team": "VGK",
+          "points": 6,
+          "rank": 6,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8482699",
+          "name": "D. Guenther",
+          "team": "UTA",
+          "points": 5,
+          "rank": 7,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8481032",
+          "name": "P. Cotter",
+          "team": "NJD",
+          "points": 5,
+          "rank": 8,
+          "rankDelta": -7
+        },
+        {
+          "playerId": "8480849",
+          "name": "B. Hayton",
+          "team": "UTA",
+          "points": 5,
+          "rank": 9,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8476456",
+          "name": "J. Huberdeau",
+          "team": "CGY",
+          "points": 5,
+          "rank": 10,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8476882",
+          "name": "T. Teravainen",
+          "team": "CHI",
+          "points": 5,
+          "rank": 11,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8477496",
+          "name": "E. Lindholm",
+          "team": "BOS",
+          "points": 5,
+          "rank": 12,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8481557",
+          "name": "M. Boldy",
+          "team": "MIN",
+          "points": 5,
+          "rank": 13,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8478397",
+          "name": "R. Andersson",
+          "team": "CGY",
+          "points": 5,
+          "rank": 14,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8484144",
+          "name": "C. Bedard",
+          "team": "CHI",
+          "points": 5,
+          "rank": 15,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8481028",
+          "name": "M. Pospisil",
+          "team": "CGY",
+          "points": 5,
+          "rank": 16,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8476474",
+          "name": "S. Noesen",
+          "team": "NJD",
+          "points": 5,
+          "rank": 17,
+          "rankDelta": -14
+        },
+        {
+          "playerId": "8477447",
+          "name": "S. Theodore",
+          "team": "VGK",
+          "points": 5,
+          "rank": 18,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8483431",
+          "name": "L. Cooley",
+          "team": "UTA",
+          "points": 5,
+          "rank": 19,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8481540",
+          "name": "C. Caufield",
+          "team": "MTL",
+          "points": 4,
+          "rank": 20,
+          "rankDelta": null
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W42",
+      "label": "Week of Oct 14 – Oct 20, 2024",
+      "players": [
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 12,
+          "rank": 1,
+          "rankDelta": 26
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 12,
+          "rank": 2,
+          "rankDelta": 66
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 12,
+          "rank": 3,
+          "rankDelta": 36
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 11,
+          "rank": 4,
+          "rankDelta": 18
+        },
+        {
+          "playerId": "8471215",
+          "name": "E. Malkin",
+          "team": "PIT",
+          "points": 11,
+          "rank": 5,
+          "rankDelta": 36
+        },
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 11,
+          "rank": 6,
+          "rankDelta": 29
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 10,
+          "rank": 7,
+          "rankDelta": -6
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 9,
+          "rank": 8,
+          "rankDelta": 15
+        },
+        {
+          "playerId": "8475913",
+          "name": "M. Stone",
+          "team": "VGK",
+          "points": 9,
+          "rank": 9,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 8,
+          "rank": 10,
+          "rankDelta": -8
+        },
+        {
+          "playerId": "8480002",
+          "name": "N. Hischier",
+          "team": "NJD",
+          "points": 8,
+          "rank": 11,
+          "rankDelta": 102
+        },
+        {
+          "playerId": "8482113",
+          "name": "A. Lundell",
+          "team": "FLA",
+          "points": 8,
+          "rank": 12,
+          "rankDelta": 224
+        },
+        {
+          "playerId": "8479343",
+          "name": "C. Keller",
+          "team": "UTA",
+          "points": 8,
+          "rank": 13,
+          "rankDelta": -10
+        },
+        {
+          "playerId": "8477964",
+          "name": "I. Barbashev",
+          "team": "VGK",
+          "points": 8,
+          "rank": 14,
+          "rankDelta": -10
+        },
+        {
+          "playerId": "8471685",
+          "name": "A. Kopitar",
+          "team": "LAK",
+          "points": 8,
+          "rank": 15,
+          "rankDelta": 31
+        },
+        {
+          "playerId": "8477955",
+          "name": "J. McCann",
+          "team": "SEA",
+          "points": 8,
+          "rank": 16,
+          "rankDelta": 90
+        },
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 8,
+          "rank": 17,
+          "rankDelta": 17
+        },
+        {
+          "playerId": "8476474",
+          "name": "S. Noesen",
+          "team": "NJD",
+          "points": 8,
+          "rank": 18,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8481540",
+          "name": "C. Caufield",
+          "team": "MTL",
+          "points": 7,
+          "rank": 19,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8479525",
+          "name": "R. Colton",
+          "team": "COL",
+          "points": 7,
+          "rank": 20,
+          "rankDelta": 96
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W43",
+      "label": "Week of Oct 21 – Oct 27, 2024",
+      "players": [
+        {
+          "playerId": "8475913",
+          "name": "M. Stone",
+          "team": "VGK",
+          "points": 17,
+          "rank": 1,
+          "rankDelta": 8
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 16,
+          "rank": 2,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 15,
+          "rank": 3,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 15,
+          "rank": 4,
+          "rankDelta": 13
+        },
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 15,
+          "rank": 5,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 15,
+          "rank": 6,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 14,
+          "rank": 7,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 14,
+          "rank": 8,
+          "rankDelta": -6
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 14,
+          "rank": 9,
+          "rankDelta": -5
+        },
+        {
+          "playerId": "8471215",
+          "name": "E. Malkin",
+          "team": "PIT",
+          "points": 14,
+          "rank": 10,
+          "rankDelta": -5
+        },
+        {
+          "playerId": "8480002",
+          "name": "N. Hischier",
+          "team": "NJD",
+          "points": 12,
+          "rank": 11,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477964",
+          "name": "I. Barbashev",
+          "team": "VGK",
+          "points": 12,
+          "rank": 12,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8479999",
+          "name": "C. Mittelstadt",
+          "team": "COL",
+          "points": 12,
+          "rank": 13,
+          "rankDelta": 57
+        },
+        {
+          "playerId": "8477955",
+          "name": "J. McCann",
+          "team": "SEA",
+          "points": 12,
+          "rank": 14,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 12,
+          "rank": 15,
+          "rankDelta": 20
+        },
+        {
+          "playerId": "8479420",
+          "name": "T. Thompson",
+          "team": "BUF",
+          "points": 11,
+          "rank": 16,
+          "rankDelta": 31
+        },
+        {
+          "playerId": "8475168",
+          "name": "M. Duchene",
+          "team": "DAL",
+          "points": 11,
+          "rank": 17,
+          "rankDelta": 61
+        },
+        {
+          "playerId": "8482113",
+          "name": "A. Lundell",
+          "team": "FLA",
+          "points": 11,
+          "rank": 18,
+          "rankDelta": -6
+        },
+        {
+          "playerId": "8476474",
+          "name": "S. Noesen",
+          "team": "NJD",
+          "points": 11,
+          "rank": 19,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8480801",
+          "name": "B. Tkachuk",
+          "team": "OTT",
+          "points": 11,
+          "rank": 20,
+          "rankDelta": 10
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W44",
+      "label": "Week of Oct 28 – Nov 3, 2024",
+      "players": [
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 21,
+          "rank": 1,
+          "rankDelta": 7
+        },
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 21,
+          "rank": 2,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 21,
+          "rank": 3,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 20,
+          "rank": 4,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 20,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8475913",
+          "name": "M. Stone",
+          "team": "VGK",
+          "points": 20,
+          "rank": 6,
+          "rankDelta": -5
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 19,
+          "rank": 7,
+          "rankDelta": 20
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 18,
+          "rank": 8,
+          "rankDelta": -5
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "CAR",
+          "points": 18,
+          "rank": 9,
+          "rankDelta": 44
+        },
+        {
+          "playerId": "8477940",
+          "name": "N. Ehlers",
+          "team": "WPG",
+          "points": 17,
+          "rank": 10,
+          "rankDelta": 23
+        },
+        {
+          "playerId": "8478440",
+          "name": "D. Strome",
+          "team": "WSH",
+          "points": 17,
+          "rank": 11,
+          "rankDelta": 41
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 16,
+          "rank": 12,
+          "rankDelta": 16
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 16,
+          "rank": 13,
+          "rankDelta": 17
+        },
+        {
+          "playerId": "8482116",
+          "name": "T. Stützle",
+          "team": "OTT",
+          "points": 16,
+          "rank": 14,
+          "rankDelta": 24
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 16,
+          "rank": 15,
+          "rankDelta": -9
+        },
+        {
+          "playerId": "8480002",
+          "name": "N. Hischier",
+          "team": "NJD",
+          "points": 15,
+          "rank": 16,
+          "rankDelta": -5
+        },
+        {
+          "playerId": "8480801",
+          "name": "B. Tkachuk",
+          "team": "OTT",
+          "points": 15,
+          "rank": 17,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8475168",
+          "name": "M. Duchene",
+          "team": "DAL",
+          "points": 15,
+          "rank": 18,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 15,
+          "rank": 19,
+          "rankDelta": -10
+        },
+        {
+          "playerId": "8477504",
+          "name": "J. Morrissey",
+          "team": "WPG",
+          "points": 15,
+          "rank": 20,
+          "rankDelta": 52
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W45",
+      "label": "Week of Nov 4 – Nov 10, 2024",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 29,
+          "rank": 1,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 28,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 24,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 23,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 23,
+          "rank": 5,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "CAR",
+          "points": 23,
+          "rank": 6,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8478440",
+          "name": "D. Strome",
+          "team": "WSH",
+          "points": 22,
+          "rank": 7,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 22,
+          "rank": 8,
+          "rankDelta": 7
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 21,
+          "rank": 9,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8475913",
+          "name": "M. Stone",
+          "team": "VGK",
+          "points": 21,
+          "rank": 10,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 20,
+          "rank": 11,
+          "rankDelta": 8
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 20,
+          "rank": 12,
+          "rankDelta": 16
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 19,
+          "rank": 13,
+          "rankDelta": -6
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 19,
+          "rank": 14,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8482116",
+          "name": "T. Stützle",
+          "team": "OTT",
+          "points": 19,
+          "rank": 15,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 19,
+          "rank": 16,
+          "rankDelta": 23
+        },
+        {
+          "playerId": "8477939",
+          "name": "W. Nylander",
+          "team": "TOR",
+          "points": 18,
+          "rank": 17,
+          "rankDelta": 12
+        },
+        {
+          "playerId": "8471214",
+          "name": "A. Ovechkin",
+          "team": "WSH",
+          "points": 18,
+          "rank": 18,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 18,
+          "rank": 19,
+          "rankDelta": -7
+        },
+        {
+          "playerId": "8477940",
+          "name": "N. Ehlers",
+          "team": "WPG",
+          "points": 18,
+          "rank": 20,
+          "rankDelta": -10
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W46",
+      "label": "Week of Nov 11 – Nov 17, 2024",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 33,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 31,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "CAR",
+          "points": 30,
+          "rank": 3,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 28,
+          "rank": 4,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 28,
+          "rank": 5,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 26,
+          "rank": 6,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478440",
+          "name": "D. Strome",
+          "team": "WSH",
+          "points": 26,
+          "rank": 7,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 25,
+          "rank": 8,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 25,
+          "rank": 9,
+          "rankDelta": -6
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 24,
+          "rank": 10,
+          "rankDelta": 9
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 24,
+          "rank": 11,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 24,
+          "rank": 12,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 24,
+          "rank": 13,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8471214",
+          "name": "A. Ovechkin",
+          "team": "WSH",
+          "points": 23,
+          "rank": 14,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 22,
+          "rank": 15,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 22,
+          "rank": 16,
+          "rankDelta": 15
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 22,
+          "rank": 17,
+          "rankDelta": 5
+        },
+        {
+          "playerId": "8477955",
+          "name": "J. McCann",
+          "team": "SEA",
+          "points": 21,
+          "rank": 18,
+          "rankDelta": 7
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 21,
+          "rank": 19,
+          "rankDelta": -5
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 21,
+          "rank": 20,
+          "rankDelta": 40
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W47",
+      "label": "Week of Nov 18 – Nov 24, 2024",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 35,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 34,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "CAR",
+          "points": 33,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 32,
+          "rank": 4,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 32,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 31,
+          "rank": 6,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 30,
+          "rank": 7,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 30,
+          "rank": 8,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 29,
+          "rank": 9,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 28,
+          "rank": 10,
+          "rankDelta": 10
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 28,
+          "rank": 11,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 28,
+          "rank": 12,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478440",
+          "name": "D. Strome",
+          "team": "WSH",
+          "points": 28,
+          "rank": 13,
+          "rankDelta": -6
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 26,
+          "rank": 14,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 26,
+          "rank": 15,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8471214",
+          "name": "A. Ovechkin",
+          "team": "WSH",
+          "points": 25,
+          "rank": 16,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 25,
+          "rank": 17,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 25,
+          "rank": 18,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 25,
+          "rank": 19,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8477939",
+          "name": "W. Nylander",
+          "team": "TOR",
+          "points": 24,
+          "rank": 20,
+          "rankDelta": 4
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W48",
+      "label": "Week of Nov 25 – Dec 1, 2024",
+      "players": [
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 38,
+          "rank": 1,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "CAR",
+          "points": 37,
+          "rank": 2,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 36,
+          "rank": 3,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 36,
+          "rank": 4,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 34,
+          "rank": 5,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 34,
+          "rank": 6,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 34,
+          "rank": 7,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478440",
+          "name": "D. Strome",
+          "team": "WSH",
+          "points": 34,
+          "rank": 8,
+          "rankDelta": 5
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 32,
+          "rank": 9,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 32,
+          "rank": 10,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 31,
+          "rank": 11,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 31,
+          "rank": 12,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 31,
+          "rank": 13,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 30,
+          "rank": 14,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8482116",
+          "name": "T. Stützle",
+          "team": "OTT",
+          "points": 30,
+          "rank": 15,
+          "rankDelta": 7
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 30,
+          "rank": 16,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 29,
+          "rank": 17,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 29,
+          "rank": 18,
+          "rankDelta": 12
+        },
+        {
+          "playerId": "8471685",
+          "name": "A. Kopitar",
+          "team": "LAK",
+          "points": 29,
+          "rank": 19,
+          "rankDelta": 6
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 28,
+          "rank": 20,
+          "rankDelta": -5
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W49",
+      "label": "Week of Dec 2 – Dec 8, 2024",
+      "players": [
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 42,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "CAR",
+          "points": 42,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 41,
+          "rank": 3,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 39,
+          "rank": 4,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 38,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 38,
+          "rank": 6,
+          "rankDelta": 7
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 37,
+          "rank": 7,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 37,
+          "rank": 8,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 37,
+          "rank": 9,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 37,
+          "rank": 10,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 36,
+          "rank": 11,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 35,
+          "rank": 12,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 35,
+          "rank": 13,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8478440",
+          "name": "D. Strome",
+          "team": "WSH",
+          "points": 35,
+          "rank": 14,
+          "rankDelta": -6
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 34,
+          "rank": 15,
+          "rankDelta": 5
+        },
+        {
+          "playerId": "8482116",
+          "name": "T. Stützle",
+          "team": "OTT",
+          "points": 34,
+          "rank": 16,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 33,
+          "rank": 17,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 32,
+          "rank": 18,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8480800",
+          "name": "Q. Hughes",
+          "team": "VAN",
+          "points": 32,
+          "rank": 19,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 31,
+          "rank": 20,
+          "rankDelta": 7
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W50",
+      "label": "Week of Dec 9 – Dec 15, 2024",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 50,
+          "rank": 1,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 47,
+          "rank": 2,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 46,
+          "rank": 3,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 46,
+          "rank": 4,
+          "rankDelta": 6
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 45,
+          "rank": 5,
+          "rankDelta": 6
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "CAR",
+          "points": 44,
+          "rank": 6,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 42,
+          "rank": 7,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 41,
+          "rank": 8,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 41,
+          "rank": 9,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 41,
+          "rank": 10,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 39,
+          "rank": 11,
+          "rankDelta": -6
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 39,
+          "rank": 12,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 38,
+          "rank": 13,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8478440",
+          "name": "D. Strome",
+          "team": "WSH",
+          "points": 37,
+          "rank": 14,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 37,
+          "rank": 15,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478010",
+          "name": "B. Point",
+          "team": "TBL",
+          "points": 36,
+          "rank": 16,
+          "rankDelta": 9
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 36,
+          "rank": 17,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 36,
+          "rank": 18,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8482116",
+          "name": "T. Stützle",
+          "team": "OTT",
+          "points": 36,
+          "rank": 19,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 35,
+          "rank": 20,
+          "rankDelta": 1
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W51",
+      "label": "Week of Dec 16 – Dec 22, 2024",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 57,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 52,
+          "rank": 2,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 52,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 49,
+          "rank": 4,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 49,
+          "rank": 5,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 49,
+          "rank": 6,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 45,
+          "rank": 7,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 45,
+          "rank": 8,
+          "rankDelta": 7
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 45,
+          "rank": 9,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "CAR",
+          "points": 44,
+          "rank": 10,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 44,
+          "rank": 11,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 43,
+          "rank": 12,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 43,
+          "rank": 13,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 42,
+          "rank": 14,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 40,
+          "rank": 15,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8480800",
+          "name": "Q. Hughes",
+          "team": "VAN",
+          "points": 40,
+          "rank": 16,
+          "rankDelta": 7
+        },
+        {
+          "playerId": "8478010",
+          "name": "B. Point",
+          "team": "TBL",
+          "points": 39,
+          "rank": 17,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8482116",
+          "name": "T. Stützle",
+          "team": "OTT",
+          "points": 39,
+          "rank": 18,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8477939",
+          "name": "W. Nylander",
+          "team": "TOR",
+          "points": 38,
+          "rank": 19,
+          "rankDelta": 9
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 38,
+          "rank": 20,
+          "rankDelta": 1
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W52",
+      "label": "Week of Dec 23 – Dec 29, 2024",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 60,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 55,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 54,
+          "rank": 3,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 53,
+          "rank": 4,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 52,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 50,
+          "rank": 6,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 50,
+          "rank": 7,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 49,
+          "rank": 8,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 48,
+          "rank": 9,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 47,
+          "rank": 10,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 46,
+          "rank": 11,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 45,
+          "rank": 12,
+          "rankDelta": -5
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 45,
+          "rank": 13,
+          "rankDelta": -5
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 44,
+          "rank": 14,
+          "rankDelta": 6
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "CAR",
+          "points": 44,
+          "rank": 15,
+          "rankDelta": -5
+        },
+        {
+          "playerId": "8478010",
+          "name": "B. Point",
+          "team": "TBL",
+          "points": 43,
+          "rank": 16,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8480800",
+          "name": "Q. Hughes",
+          "team": "VAN",
+          "points": 42,
+          "rank": 17,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8477939",
+          "name": "W. Nylander",
+          "team": "TOR",
+          "points": 41,
+          "rank": 18,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 41,
+          "rank": 19,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 41,
+          "rank": 20,
+          "rankDelta": -5
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W01",
+      "label": "Week of Dec 30 – Jan 5, 2025",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 65,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 59,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 57,
+          "rank": 3,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 56,
+          "rank": 4,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 55,
+          "rank": 5,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 54,
+          "rank": 6,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 52,
+          "rank": 7,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 52,
+          "rank": 8,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 50,
+          "rank": 9,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 49,
+          "rank": 10,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 48,
+          "rank": 11,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 47,
+          "rank": 12,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "CAR",
+          "points": 47,
+          "rank": 13,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 46,
+          "rank": 14,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 46,
+          "rank": 15,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8478010",
+          "name": "B. Point",
+          "team": "TBL",
+          "points": 45,
+          "rank": 16,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478460",
+          "name": "Z. Werenski",
+          "team": "CBJ",
+          "points": 45,
+          "rank": 17,
+          "rankDelta": 9
+        },
+        {
+          "playerId": "8478440",
+          "name": "D. Strome",
+          "team": "WSH",
+          "points": 44,
+          "rank": 18,
+          "rankDelta": 7
+        },
+        {
+          "playerId": "8477939",
+          "name": "W. Nylander",
+          "team": "TOR",
+          "points": 43,
+          "rank": 19,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 43,
+          "rank": 20,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W02",
+      "label": "Week of Jan 6 – Jan 12, 2025",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 68,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 63,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 62,
+          "rank": 3,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 60,
+          "rank": 4,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 59,
+          "rank": 5,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 58,
+          "rank": 6,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 55,
+          "rank": 7,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 54,
+          "rank": 8,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 52,
+          "rank": 9,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 51,
+          "rank": 10,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 50,
+          "rank": 11,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 50,
+          "rank": 12,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 50,
+          "rank": 13,
+          "rankDelta": 7
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "CAR",
+          "points": 50,
+          "rank": 14,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 49,
+          "rank": 15,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 49,
+          "rank": 16,
+          "rankDelta": -6
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 48,
+          "rank": 17,
+          "rankDelta": 6
+        },
+        {
+          "playerId": "8478460",
+          "name": "Z. Werenski",
+          "team": "CBJ",
+          "points": 48,
+          "rank": 18,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8471675",
+          "name": "S. Crosby",
+          "team": "PIT",
+          "points": 48,
+          "rank": 19,
+          "rankDelta": 6
+        },
+        {
+          "playerId": "8478010",
+          "name": "B. Point",
+          "team": "TBL",
+          "points": 47,
+          "rank": 20,
+          "rankDelta": -4
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W03",
+      "label": "Week of Jan 13 – Jan 19, 2025",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 73,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 69,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 68,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 65,
+          "rank": 4,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 64,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 63,
+          "rank": 6,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 60,
+          "rank": 7,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 56,
+          "rank": 8,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 55,
+          "rank": 9,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 54,
+          "rank": 10,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 53,
+          "rank": 11,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 52,
+          "rank": 12,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 52,
+          "rank": 13,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 51,
+          "rank": 14,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 51,
+          "rank": 15,
+          "rankDelta": 10
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "CAR",
+          "points": 51,
+          "rank": 16,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478460",
+          "name": "Z. Werenski",
+          "team": "CBJ",
+          "points": 51,
+          "rank": 17,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478864",
+          "name": "K. Kaprizov",
+          "team": "MIN",
+          "points": 50,
+          "rank": 18,
+          "rankDelta": -6
+        },
+        {
+          "playerId": "8482078",
+          "name": "L. Raymond",
+          "team": "DET",
+          "points": 50,
+          "rank": 19,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8480800",
+          "name": "Q. Hughes",
+          "team": "VAN",
+          "points": 50,
+          "rank": 20,
+          "rankDelta": 2
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W04",
+      "label": "Week of Jan 20 – Jan 26, 2025",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 77,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 74,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 73,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 68,
+          "rank": 4,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 65,
+          "rank": 5,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "CAR",
+          "points": 64,
+          "rank": 6,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 63,
+          "rank": 7,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 62,
+          "rank": 8,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 59,
+          "rank": 9,
+          "rankDelta": 6
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 57,
+          "rank": 10,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "COL",
+          "points": 57,
+          "rank": 11,
+          "rankDelta": 5
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 56,
+          "rank": 12,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 56,
+          "rank": 13,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 56,
+          "rank": 14,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 55,
+          "rank": 15,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8479343",
+          "name": "C. Keller",
+          "team": "UTA",
+          "points": 54,
+          "rank": 16,
+          "rankDelta": 11
+        },
+        {
+          "playerId": "8478460",
+          "name": "Z. Werenski",
+          "team": "CBJ",
+          "points": 54,
+          "rank": 17,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480800",
+          "name": "Q. Hughes",
+          "team": "VAN",
+          "points": 54,
+          "rank": 18,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 53,
+          "rank": 19,
+          "rankDelta": -5
+        },
+        {
+          "playerId": "8480893",
+          "name": "K. Marchenko",
+          "team": "CBJ",
+          "points": 53,
+          "rank": 20,
+          "rankDelta": 3
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W05",
+      "label": "Week of Jan 27 – Feb 2, 2025",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 80,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 77,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 76,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 70,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 67,
+          "rank": 5,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 67,
+          "rank": 6,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "CAR",
+          "points": 66,
+          "rank": 7,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 66,
+          "rank": 8,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 65,
+          "rank": 9,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 61,
+          "rank": 10,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 61,
+          "rank": 11,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "COL",
+          "points": 60,
+          "rank": 12,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 59,
+          "rank": 13,
+          "rankDelta": 6
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 59,
+          "rank": 14,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8480800",
+          "name": "Q. Hughes",
+          "team": "VAN",
+          "points": 59,
+          "rank": 15,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 58,
+          "rank": 16,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 58,
+          "rank": 17,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8482078",
+          "name": "L. Raymond",
+          "team": "DET",
+          "points": 57,
+          "rank": 18,
+          "rankDelta": 5
+        },
+        {
+          "playerId": "8471675",
+          "name": "S. Crosby",
+          "team": "PIT",
+          "points": 57,
+          "rank": 19,
+          "rankDelta": 5
+        },
+        {
+          "playerId": "8478460",
+          "name": "Z. Werenski",
+          "team": "CBJ",
+          "points": 57,
+          "rank": 20,
+          "rankDelta": -3
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W06",
+      "label": "Week of Feb 3 – Feb 9, 2025",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 87,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 83,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 82,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 71,
+          "rank": 4,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 71,
+          "rank": 5,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 69,
+          "rank": 6,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 69,
+          "rank": 7,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 68,
+          "rank": 8,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "CAR",
+          "points": 66,
+          "rank": 9,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 65,
+          "rank": 10,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "COL",
+          "points": 64,
+          "rank": 11,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 64,
+          "rank": 12,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 63,
+          "rank": 13,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 63,
+          "rank": 14,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 62,
+          "rank": 15,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 62,
+          "rank": 16,
+          "rankDelta": 8
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 61,
+          "rank": 17,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8479343",
+          "name": "C. Keller",
+          "team": "UTA",
+          "points": 60,
+          "rank": 18,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8482078",
+          "name": "L. Raymond",
+          "team": "DET",
+          "points": 59,
+          "rank": 19,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478460",
+          "name": "Z. Werenski",
+          "team": "CBJ",
+          "points": 59,
+          "rank": 20,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W08",
+      "label": "Week of Feb 17 – Feb 23, 2025",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 87,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 86,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 83,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 72,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 71,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 70,
+          "rank": 6,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 69,
+          "rank": 7,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 69,
+          "rank": 8,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 68,
+          "rank": 9,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 68,
+          "rank": 10,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "CAR",
+          "points": 67,
+          "rank": 11,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 64,
+          "rank": 12,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 64,
+          "rank": 13,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 64,
+          "rank": 14,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "COL",
+          "points": 64,
+          "rank": 15,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8482078",
+          "name": "L. Raymond",
+          "team": "DET",
+          "points": 63,
+          "rank": 16,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8479343",
+          "name": "C. Keller",
+          "team": "UTA",
+          "points": 63,
+          "rank": 17,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 62,
+          "rank": 18,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8478439",
+          "name": "T. Konecny",
+          "team": "PHI",
+          "points": 62,
+          "rank": 19,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478460",
+          "name": "Z. Werenski",
+          "team": "CBJ",
+          "points": 62,
+          "rank": 20,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W09",
+      "label": "Week of Feb 24 – Mar 2, 2025",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 91,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 90,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 87,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 75,
+          "rank": 4,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 75,
+          "rank": 5,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 75,
+          "rank": 6,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 74,
+          "rank": 7,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 72,
+          "rank": 8,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 70,
+          "rank": 9,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "CAR",
+          "points": 70,
+          "rank": 10,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8479343",
+          "name": "C. Keller",
+          "team": "UTA",
+          "points": 69,
+          "rank": 11,
+          "rankDelta": 6
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 68,
+          "rank": 12,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "COL",
+          "points": 68,
+          "rank": 13,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 68,
+          "rank": 14,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 67,
+          "rank": 15,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 67,
+          "rank": 16,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8471675",
+          "name": "S. Crosby",
+          "team": "PIT",
+          "points": 65,
+          "rank": 17,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 64,
+          "rank": 18,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478460",
+          "name": "Z. Werenski",
+          "team": "CBJ",
+          "points": 64,
+          "rank": 19,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8482078",
+          "name": "L. Raymond",
+          "team": "DET",
+          "points": 63,
+          "rank": 20,
+          "rankDelta": -4
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W10",
+      "label": "Week of Mar 3 – Mar 9, 2025",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 100,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 95,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 92,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 81,
+          "rank": 4,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 80,
+          "rank": 5,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 79,
+          "rank": 6,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 79,
+          "rank": 7,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 77,
+          "rank": 8,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 75,
+          "rank": 9,
+          "rankDelta": 7
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "DAL",
+          "points": 73,
+          "rank": 10,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 72,
+          "rank": 11,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8479343",
+          "name": "C. Keller",
+          "team": "UTA",
+          "points": 72,
+          "rank": 12,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "COL",
+          "points": 71,
+          "rank": 13,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 70,
+          "rank": 14,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 70,
+          "rank": 15,
+          "rankDelta": -6
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 70,
+          "rank": 16,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 68,
+          "rank": 17,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8471675",
+          "name": "S. Crosby",
+          "team": "PIT",
+          "points": 68,
+          "rank": 18,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478460",
+          "name": "Z. Werenski",
+          "team": "CBJ",
+          "points": 68,
+          "rank": 19,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 67,
+          "rank": 20,
+          "rankDelta": 5
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W11",
+      "label": "Week of Mar 10 – Mar 16, 2025",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 103,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 101,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 93,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 86,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 85,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 82,
+          "rank": 6,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 80,
+          "rank": 7,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 80,
+          "rank": 8,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 79,
+          "rank": 9,
+          "rankDelta": 7
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 78,
+          "rank": 10,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 75,
+          "rank": 11,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8479343",
+          "name": "C. Keller",
+          "team": "UTA",
+          "points": 75,
+          "rank": 12,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "DAL",
+          "points": 74,
+          "rank": 13,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 73,
+          "rank": 14,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "COL",
+          "points": 73,
+          "rank": 15,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8471675",
+          "name": "S. Crosby",
+          "team": "PIT",
+          "points": 73,
+          "rank": 16,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 72,
+          "rank": 17,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 72,
+          "rank": 18,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8481559",
+          "name": "J. Hughes",
+          "team": "NJD",
+          "points": 70,
+          "rank": 19,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8482078",
+          "name": "L. Raymond",
+          "team": "DET",
+          "points": 69,
+          "rank": 20,
+          "rankDelta": 5
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W12",
+      "label": "Week of Mar 17 – Mar 23, 2025",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 105,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 101,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 98,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 90,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 87,
+          "rank": 5,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 86,
+          "rank": 6,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 85,
+          "rank": 7,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 84,
+          "rank": 8,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 81,
+          "rank": 9,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 81,
+          "rank": 10,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8471675",
+          "name": "S. Crosby",
+          "team": "PIT",
+          "points": 78,
+          "rank": 11,
+          "rankDelta": 5
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 77,
+          "rank": 12,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 77,
+          "rank": 13,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8479343",
+          "name": "C. Keller",
+          "team": "UTA",
+          "points": 77,
+          "rank": 14,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 75,
+          "rank": 15,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 75,
+          "rank": 16,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "COL",
+          "points": 75,
+          "rank": 17,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "DAL",
+          "points": 74,
+          "rank": 18,
+          "rankDelta": -5
+        },
+        {
+          "playerId": "8477939",
+          "name": "W. Nylander",
+          "team": "TOR",
+          "points": 73,
+          "rank": 19,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8480018",
+          "name": "N. Suzuki",
+          "team": "MTL",
+          "points": 72,
+          "rank": 20,
+          "rankDelta": 1
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W13",
+      "label": "Week of Mar 24 – Mar 30, 2025",
+      "players": [
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 109,
+          "rank": 1,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 109,
+          "rank": 2,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 104,
+          "rank": 3,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 93,
+          "rank": 4,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 91,
+          "rank": 5,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 90,
+          "rank": 6,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 90,
+          "rank": 7,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 86,
+          "rank": 8,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 86,
+          "rank": 9,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 84,
+          "rank": 10,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 81,
+          "rank": 11,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 81,
+          "rank": 12,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "DAL",
+          "points": 81,
+          "rank": 13,
+          "rankDelta": 5
+        },
+        {
+          "playerId": "8471675",
+          "name": "S. Crosby",
+          "team": "PIT",
+          "points": 81,
+          "rank": 14,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "COL",
+          "points": 80,
+          "rank": 15,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8477939",
+          "name": "W. Nylander",
+          "team": "TOR",
+          "points": 79,
+          "rank": 16,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 79,
+          "rank": 17,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8479343",
+          "name": "C. Keller",
+          "team": "UTA",
+          "points": 79,
+          "rank": 18,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8480018",
+          "name": "N. Suzuki",
+          "team": "MTL",
+          "points": 77,
+          "rank": 19,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8477933",
+          "name": "S. Reinhart",
+          "team": "FLA",
+          "points": 76,
+          "rank": 20,
+          "rankDelta": -5
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W14",
+      "label": "Week of Mar 31 – Apr 6, 2025",
+      "players": [
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 115,
+          "rank": 1,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 112,
+          "rank": 2,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 106,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 97,
+          "rank": 4,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 94,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 93,
+          "rank": 6,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 91,
+          "rank": 7,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 91,
+          "rank": 8,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 90,
+          "rank": 9,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 88,
+          "rank": 10,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8471675",
+          "name": "S. Crosby",
+          "team": "PIT",
+          "points": 86,
+          "rank": 11,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "DAL",
+          "points": 84,
+          "rank": 12,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8480018",
+          "name": "N. Suzuki",
+          "team": "MTL",
+          "points": 84,
+          "rank": 13,
+          "rankDelta": 6
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 83,
+          "rank": 14,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8477939",
+          "name": "W. Nylander",
+          "team": "TOR",
+          "points": 82,
+          "rank": 15,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 82,
+          "rank": 16,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 82,
+          "rank": 17,
+          "rankDelta": -5
+        },
+        {
+          "playerId": "8479343",
+          "name": "C. Keller",
+          "team": "UTA",
+          "points": 82,
+          "rank": 18,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "COL",
+          "points": 81,
+          "rank": 19,
+          "rankDelta": -4
+        },
+        {
+          "playerId": "8475168",
+          "name": "M. Duchene",
+          "team": "DAL",
+          "points": 79,
+          "rank": 20,
+          "rankDelta": 2
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W15",
+      "label": "Week of Apr 7 – Apr 13, 2025",
+      "players": [
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 119,
+          "rank": 1,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 116,
+          "rank": 2,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 106,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 104,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 99,
+          "rank": 5,
+          "rankDelta": 4
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 99,
+          "rank": 6,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 96,
+          "rank": 7,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 93,
+          "rank": 8,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 92,
+          "rank": 9,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 90,
+          "rank": 10,
+          "rankDelta": 7
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 89,
+          "rank": 11,
+          "rankDelta": 5
+        },
+        {
+          "playerId": "8471675",
+          "name": "S. Crosby",
+          "team": "PIT",
+          "points": 89,
+          "rank": 12,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 88,
+          "rank": 13,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "DAL",
+          "points": 87,
+          "rank": 14,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8480018",
+          "name": "N. Suzuki",
+          "team": "MTL",
+          "points": 87,
+          "rank": 15,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 86,
+          "rank": 16,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8479343",
+          "name": "C. Keller",
+          "team": "UTA",
+          "points": 85,
+          "rank": 17,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8477939",
+          "name": "W. Nylander",
+          "team": "TOR",
+          "points": 84,
+          "rank": 18,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "COL",
+          "points": 83,
+          "rank": 19,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8475168",
+          "name": "M. Duchene",
+          "team": "DAL",
+          "points": 81,
+          "rank": 20,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "isoWeek": "2025-W16",
+      "label": "Week of Apr 14 – Apr 20, 2025",
+      "players": [
+        {
+          "playerId": "8476453",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 121,
+          "rank": 1,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477492",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 116,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "L. Draisaitl",
+          "team": "EDM",
+          "points": 106,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 106,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478483",
+          "name": "M. Marner",
+          "team": "TOR",
+          "points": 102,
+          "rank": 5,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 100,
+          "rank": 6,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478398",
+          "name": "K. Connor",
+          "team": "WPG",
+          "points": 97,
+          "rank": 7,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478403",
+          "name": "J. Eichel",
+          "team": "VGK",
+          "points": 94,
+          "rank": 8,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480069",
+          "name": "C. Makar",
+          "team": "COL",
+          "points": 92,
+          "rank": 9,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8471675",
+          "name": "S. Crosby",
+          "team": "PIT",
+          "points": 91,
+          "rank": 10,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8479542",
+          "name": "B. Hagel",
+          "team": "TBL",
+          "points": 90,
+          "rank": 11,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8479343",
+          "name": "C. Keller",
+          "team": "UTA",
+          "points": 90,
+          "rank": 12,
+          "rankDelta": 5
+        },
+        {
+          "playerId": "8478550",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 89,
+          "rank": 13,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8480018",
+          "name": "N. Suzuki",
+          "team": "MTL",
+          "points": 89,
+          "rank": 14,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478420",
+          "name": "M. Rantanen",
+          "team": "DAL",
+          "points": 88,
+          "rank": 15,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8479407",
+          "name": "J. Bratt",
+          "team": "NJD",
+          "points": 88,
+          "rank": 16,
+          "rankDelta": -3
+        },
+        {
+          "playerId": "8476460",
+          "name": "M. Scheifele",
+          "team": "WPG",
+          "points": 87,
+          "rank": 17,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8477939",
+          "name": "W. Nylander",
+          "team": "TOR",
+          "points": 84,
+          "rank": 18,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8480039",
+          "name": "M. Necas",
+          "team": "COL",
+          "points": 83,
+          "rank": 19,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478010",
+          "name": "B. Point",
+          "team": "TBL",
+          "points": 82,
+          "rank": 20,
+          "rankDelta": 2
+        }
+      ]
+    }
+  ]
+}

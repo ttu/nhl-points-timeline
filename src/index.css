@@ -1,0 +1,95 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-surface: #0a0a0f;
+  --color-surface-glow: #0f1218;
+  --color-card: #12121a;
+  --color-card-hover: #1a1a25;
+  --color-elevated: #16161f;
+  --color-border: #252530;
+  --color-border-light: #2a2a38;
+  --color-text: #e8e8ed;
+  --color-muted: #8888a0;
+  --color-dim: #55556a;
+  --color-accent: #00d4ff;
+  --color-accent-soft: #00d4ff26;
+  --color-positive: #00e676;
+  --color-negative: #ff5c7a;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply m-0 min-h-dvh antialiased;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    font-family:
+      'Outfit',
+      system-ui,
+      -apple-system,
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Subtle top glow + depth (aligned with gartner-trend-tracker style) */
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse 120% 80% at 50% -20%, var(--color-accent-soft), transparent 55%),
+      radial-gradient(ellipse 80% 50% at 100% 0%, #1a2030 0%, transparent 45%);
+    opacity: 1;
+  }
+
+  /* Film grain */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+    opacity: 0.028;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    background-size: 256px;
+  }
+
+  #root {
+    position: relative;
+    z-index: 1;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-surface);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-border);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-dim);
+  }
+}
+
+@layer utilities {
+  .font-mono-ui {
+    font-family:
+      'JetBrains Mono',
+      ui-monospace,
+      monospace;
+  }
+}

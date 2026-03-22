@@ -1,0 +1,216 @@
+{
+  "seasonId": "2024-2025",
+  "label": "2024–25 (sample data)",
+  "weeks": [
+    {
+      "isoWeek": "2024-W42",
+      "label": "Week of Oct 14, 2024",
+      "players": [
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 14,
+          "rank": 1,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8477934",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 13,
+          "rank": 2,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 12,
+          "rank": 3,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8476880",
+          "name": "T. Thompson",
+          "team": "BUF",
+          "points": 11,
+          "rank": 4,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8478420",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 10,
+          "rank": 5,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8476462",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 9,
+          "rank": 6,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8478427",
+          "name": "A. Matthews",
+          "team": "TOR",
+          "points": 8,
+          "rank": 7,
+          "rankDelta": null
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 7,
+          "rank": 8,
+          "rankDelta": null
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W43",
+      "label": "Week of Oct 21, 2024",
+      "players": [
+        {
+          "playerId": "8477934",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 19,
+          "rank": 1,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 18,
+          "rank": 2,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8476453",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 17,
+          "rank": 3,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478427",
+          "name": "A. Matthews",
+          "team": "TOR",
+          "points": 16,
+          "rank": 4,
+          "rankDelta": 3
+        },
+        {
+          "playerId": "8476880",
+          "name": "T. Thompson",
+          "team": "BUF",
+          "points": 15,
+          "rank": 5,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8478420",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 14,
+          "rank": 6,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8476462",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 13,
+          "rank": 7,
+          "rankDelta": -1
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 12,
+          "rank": 8,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "isoWeek": "2024-W44",
+      "label": "Week of Oct 28, 2024",
+      "players": [
+        {
+          "playerId": "8476453",
+          "name": "N. MacKinnon",
+          "team": "COL",
+          "points": 24,
+          "rank": 1,
+          "rankDelta": 2
+        },
+        {
+          "playerId": "8478402",
+          "name": "C. McDavid",
+          "team": "EDM",
+          "points": 23,
+          "rank": 2,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477934",
+          "name": "N. Kucherov",
+          "team": "TBL",
+          "points": 22,
+          "rank": 3,
+          "rankDelta": -2
+        },
+        {
+          "playerId": "8478427",
+          "name": "A. Matthews",
+          "team": "TOR",
+          "points": 21,
+          "rank": 4,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8476880",
+          "name": "T. Thompson",
+          "team": "BUF",
+          "points": 20,
+          "rank": 5,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8478420",
+          "name": "A. Panarin",
+          "team": "NYR",
+          "points": 19,
+          "rank": 6,
+          "rankDelta": 0
+        },
+        {
+          "playerId": "8477956",
+          "name": "D. Pastrnak",
+          "team": "BOS",
+          "points": 18,
+          "rank": 7,
+          "rankDelta": 1
+        },
+        {
+          "playerId": "8476462",
+          "name": "M. Rantanen",
+          "team": "COL",
+          "points": 17,
+          "rank": 8,
+          "rankDelta": 0
+        }
+      ]
+    }
+  ]
+}
