@@ -32,30 +32,36 @@ function WeekControls(props: {
   const atEnd = weekIndex >= weekCount - 1
 
   return (
-    <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-      <div>
+    <div className="flex min-w-0 w-full flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <div className="min-w-0">
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent/90">
           Calendar week
         </p>
-        <p className="text-lg font-semibold text-text">{snapshot?.label}</p>
+        <p className="text-lg font-semibold text-balance text-text break-words">
+          {snapshot?.label}
+        </p>
         <p className="font-mono-ui text-sm text-dim">{snapshot?.isoWeek}</p>
       </div>
-      <div className="flex gap-2">
+      <div className="flex min-w-0 w-full flex-col gap-2 sm:w-auto sm:shrink-0 sm:flex-row sm:gap-2">
         <button
           type="button"
-          className="rounded-lg border border-border bg-elevated px-4 py-2 text-sm font-medium text-text shadow-sm transition hover:border-border-light hover:bg-card-hover disabled:cursor-not-allowed disabled:opacity-40"
+          className="w-full min-w-0 rounded-lg border border-border bg-elevated px-3 py-2.5 text-sm font-medium text-text shadow-sm transition hover:border-border-light hover:bg-card-hover disabled:cursor-not-allowed disabled:opacity-40 sm:w-auto sm:px-4 sm:py-2"
           onClick={onPrev}
           disabled={atStart}
+          aria-label="Earlier week"
         >
-          ← Earlier
+          <span className="sm:hidden">← Prev</span>
+          <span className="hidden sm:inline">← Earlier</span>
         </button>
         <button
           type="button"
-          className="rounded-lg border border-border bg-elevated px-4 py-2 text-sm font-medium text-text shadow-sm transition hover:border-border-light hover:bg-card-hover disabled:cursor-not-allowed disabled:opacity-40"
+          className="w-full min-w-0 rounded-lg border border-border bg-elevated px-3 py-2.5 text-sm font-medium text-text shadow-sm transition hover:border-border-light hover:bg-card-hover disabled:cursor-not-allowed disabled:opacity-40 sm:w-auto sm:px-4 sm:py-2"
           onClick={onNext}
           disabled={atEnd}
+          aria-label="Later week"
         >
-          Later →
+          <span className="sm:hidden">Next →</span>
+          <span className="hidden sm:inline">Later →</span>
         </button>
       </div>
     </div>
@@ -75,10 +81,10 @@ function TimelineTransport(props: {
   const position = weekCount > 0 ? weekIndex + 1 : 0
 
   return (
-    <div className="space-y-3 rounded-2xl border border-border bg-card/70 p-5 shadow-[0_0_0_1px_rgba(0,212,255,0.04)] backdrop-blur-sm">
+    <div className="min-w-0 w-full space-y-3 rounded-2xl border border-border bg-card/70 p-4 shadow-[0_0_0_1px_rgba(0,212,255,0.04)] backdrop-blur-sm sm:p-5">
       <button
         type="button"
-        className={`flex w-full items-center justify-center gap-2 rounded-xl border px-4 py-3 text-sm font-semibold tracking-wide transition disabled:cursor-not-allowed disabled:opacity-40 ${
+        className={`flex w-full min-w-0 items-center justify-center gap-2 whitespace-normal rounded-xl border px-3 py-3 text-center text-sm font-semibold leading-snug tracking-wide transition disabled:cursor-not-allowed disabled:opacity-40 sm:px-4 ${
           playingForward
             ? 'border-accent bg-accent-soft text-accent shadow-[0_0_28px_-6px_var(--color-accent)]'
             : 'border-accent/45 bg-accent/12 text-accent hover:border-accent/70 hover:bg-accent/20'
@@ -113,11 +119,11 @@ function TimelineTransport(props: {
         )}
       </button>
 
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-muted">
+      <div className="flex min-w-0 flex-col gap-1.5 sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-between sm:gap-3">
+        <p className="shrink-0 text-xs font-semibold uppercase tracking-[0.2em] text-muted">
           Timeline
         </p>
-        <p className="font-mono-ui text-sm tabular-nums text-muted">
+        <p className="min-w-0 font-mono-ui text-sm tabular-nums text-muted">
           {weekCount > 0 ? (
             <>
               Week <span className="text-text">{position}</span>
@@ -160,8 +166,9 @@ function TimelineTransport(props: {
   )
 }
 
+/** Team is `auto` (content-sized); only Player uses `1fr` — two equal `1fr` cols were stretching Team and leaving a gap before Pts. */
 const ROW_GRID =
-  'grid grid-cols-[2.25rem_minmax(0,1fr)_minmax(0,1fr)_3.5rem_5.5rem] items-center gap-x-3 px-3 text-sm'
+  'grid grid-cols-[2.25rem_minmax(0,1fr)_auto_3.5rem_5.5rem] items-center gap-x-2 px-3 text-sm sm:gap-x-3'
 
 const ROW_SPRING = { type: 'spring' as const, stiffness: 380, damping: 32, mass: 0.85 }
 
@@ -170,10 +177,10 @@ function LeaderboardTable(props: { snapshot: WeekSnapshot | undefined }) {
   if (!snapshot) return null
 
   return (
-    <div className="overflow-x-auto rounded-2xl border border-border bg-card/40 shadow-[0_0_0_1px_rgba(0,212,255,0.04)] backdrop-blur-sm">
+    <div className="min-w-0 w-full max-w-full overflow-x-auto overscroll-x-contain rounded-2xl border border-border bg-card/40 shadow-[0_0_0_1px_rgba(0,212,255,0.04)] backdrop-blur-sm">
       <div
         role="table"
-        className="w-full min-w-[28rem] text-left"
+        className="w-full min-w-0 text-left sm:min-w-[28rem]"
         aria-label="Points leaderboard"
       >
         <div
@@ -202,7 +209,11 @@ function LeaderboardTable(props: { snapshot: WeekSnapshot | undefined }) {
               <div role="cell" className="font-mono-ui text-dim">
                 {row.rank}
               </div>
-              <div role="cell" className="font-medium text-text">
+              <div
+                role="cell"
+                className="min-w-0 truncate font-medium text-text"
+                title={row.name}
+              >
                 {row.name}
               </div>
               <div role="cell" className="text-muted">
@@ -311,8 +322,8 @@ function App() {
   }, [playingForward])
 
   return (
-    <div className="mx-auto flex min-h-dvh max-w-3xl flex-col gap-10 px-4 pb-16 pt-12 sm:px-6">
-      <header className="space-y-3 text-left">
+    <div className="mx-auto flex min-h-dvh min-w-0 max-w-3xl flex-col gap-10 px-4 pb-16 pt-12 sm:px-6">
+      <header className="min-w-0 space-y-3 text-left">
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent/90">
           NHL points race
         </p>
@@ -357,7 +368,7 @@ function App() {
       ) : null}
 
       {timeline ? (
-        <>
+        <div className="flex min-w-0 w-full flex-col gap-10">
           <TimelineTransport
             weekIndex={weekIndex}
             weekCount={weekCount}
@@ -373,7 +384,7 @@ function App() {
             onNext={goNext}
           />
           <LeaderboardTable snapshot={snapshot} />
-        </>
+        </div>
       ) : null}
     </div>
   )
