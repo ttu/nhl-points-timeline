@@ -32,13 +32,16 @@ npm run build
 
 ## Regenerate season JSON
 
-Requires network access to the NHL API (~10 minutes for a full season):
+Requires network access to the NHL API (~10 minutes per full season):
 
-```bash
-npm run build:timeline
-```
+| Command | Output file |
+|---------|-------------|
+| `npm run build:timeline` | `20252026-regular.json` (default season) |
+| `npm run build:timeline:2425` | `20242025-regular.json` (2024–25) |
+| `npm run build:timeline:2526` | `20252026-regular.json` (2025–26) |
+| `npm run build:timeline:all` | both files, one after the other |
 
-See [docs/data.md](./docs/data.md) for environment variables and [docs/development.md](./docs/development.md) for troubleshooting.
+`npm run build:timeline` alone does **not** refresh 2024–25; use `build:timeline:2425` or set `NHL_SEASON=20242025`. See [docs/data.md](./docs/data.md) and [docs/development.md](./docs/development.md).
 
 ## License
 

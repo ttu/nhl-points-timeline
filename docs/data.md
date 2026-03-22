@@ -75,6 +75,14 @@ For each skater in the current top 20:
 - First week in the file: `rankDelta` is **`null`** for everyone.
 - If a skater was not ranked last week (e.g. had zero points): no previous rank → **`null`** (rare in mid/late season for top scorers).
 
+### Points delta (`pointsDelta`)
+
+For each skater in the current top 20:
+
+- **Generator** (`build-season-timeline.ts`): `pointsDelta = currentCumulativePoints - cumulativePointsAtEndOfPreviousWeek`, using the full in-memory cumulative map (correct even if the skater was outside last week’s top 20).
+- First ISO week in the season: **`null`** for everyone (same idea as `rankDelta`).
+- **Older JSON** without `pointsDelta`: the app’s `parseSeasonTimeline()` in `src/loadData.ts` can infer it when the skater appears in **both** the current and previous week’s `players` arrays: `current.points - previous.points`. If they were not in last week’s top-20 snapshot, it stays **`null`** until you regenerate with the script.
+
 ## HTTP behavior (generator)
 
 - **Sequential** boxscore fetches with a **delay** between requests to limit **429 Too Many Requests**.
@@ -101,7 +109,8 @@ The file must match what `parseSeasonTimeline()` expects in `src/loadData.ts`:
           "team": "TBL",
           "points": 121,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         }
       ]
     }
@@ -115,9 +124,11 @@ The file must match what `parseSeasonTimeline()` expects in `src/loadData.ts`:
 
 | Variable | Meaning |
 |----------|---------|
-| `NHL_SEASON` | Eight-digit season id (default `20252026`). |
+| `NHL_SEASON` | Eight-digit season id (default **`20252026`**). Use **`20242025`** to build 2024–25 → `20242025-regular.json`. |
 | `OUT_FILE` | Filename under `public/data/` (default `<season>-regular.json`). |
 | `NHL_MAX_GAMES` | If set, only the first *N* games after sorting (smoke tests). |
+
+**Note:** `npm run build:timeline` uses the default season only. For 2024–25 run `npm run build:timeline:2425` or `NHL_SEASON=20242025 npm run build:timeline`.
 
 ## Runtime loading (browser)
 

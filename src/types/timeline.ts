@@ -9,6 +9,8 @@ export type TimelinePlayer = {
   rank: number
   /** previous_rank − current_rank vs last week (positive = moved up); null on first week. */
   rankDelta: number | null
+  /** Cumulative points gained since previous week snapshot; null on first week. */
+  pointsDelta: number | null
 }
 
 export type WeekSnapshot = {

@@ -237,7 +237,9 @@ async function main(): Promise<void> {
     ? Math.max(1, Number(process.env.NHL_MAX_GAMES))
     : undefined
 
-  console.error(`Season ${season} (${seasonLabel(season)}) — loading schedules…`)
+  console.error(
+    `Season ${season} (${seasonLabel(season)}) → public/data/${outName} — loading schedules…`,
+  )
   let games = await loadRegularSeasonGameIds(season)
   if (maxGames != null && games.length > maxGames) {
     games = games.slice(0, maxGames)
@@ -261,6 +263,8 @@ async function main(): Promise<void> {
     label: string
     ranks: Map<number, number>
     top20: { playerId: number; name: string; team: string; points: number; rank: number }[]
+    /** Cumulative points for every skater at this week end (for Δpts vs prior week). */
+    pointsByPlayer: Map<number, number>
   }[] = []
 
   for (let gi = 0; gi < games.length; gi++) {
@@ -297,11 +301,17 @@ async function main(): Promise<void> {
         }
       })
 
+      const pointsByPlayer = new Map<number, number>()
+      for (const [id, a] of cumulative) {
+        pointsByPlayer.set(id, a.points)
+      }
+
       weeks.push({
         isoWeek: thisWeek,
         label: weekLabelForGameDate(g.gameDate),
         ranks,
         top20,
+        pointsByPlayer,
       })
     }
   }
@@ -315,6 +325,11 @@ async function main(): Promise<void> {
         const pr = prev.ranks.get(row.playerId)
         if (pr != null) rankDelta = pr - globalRank
       }
+      let pointsDelta: number | null = null
+      if (prev) {
+        const before = prev.pointsByPlayer.get(row.playerId) ?? 0
+        pointsDelta = row.points - before
+      }
       return {
         playerId: String(row.playerId),
         name: row.name,
@@ -322,6 +337,7 @@ async function main(): Promise<void> {
         points: row.points,
         rank: row.rank,
         rankDelta,
+        pointsDelta,
       }
     })
     return {

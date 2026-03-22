@@ -12,7 +12,8 @@
           "team": "VGK",
           "points": 7,
           "rank": 1,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8480039",
@@ -20,7 +21,8 @@
           "team": "COL",
           "points": 6,
           "rank": 2,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8478864",
@@ -28,7 +30,8 @@
           "team": "MIN",
           "points": 6,
           "rank": 3,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8481557",
@@ -36,7 +39,8 @@
           "team": "MIN",
           "points": 6,
           "rank": 4,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8477492",
@@ -44,7 +48,8 @@
           "team": "COL",
           "points": 6,
           "rank": 5,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8481604",
@@ -52,7 +57,8 @@
           "team": "VGK",
           "points": 5,
           "rank": 6,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8481596",
@@ -60,7 +66,8 @@
           "team": "OTT",
           "points": 5,
           "rank": 7,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8476460",
@@ -68,7 +75,8 @@
           "team": "WPG",
           "points": 5,
           "rank": 8,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8483493",
@@ -76,7 +84,8 @@
           "team": "CHI",
           "points": 5,
           "rank": 9,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8471215",
@@ -84,7 +93,8 @@
           "team": "PIT",
           "points": 5,
           "rank": 10,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8475913",
@@ -92,7 +102,8 @@
           "team": "VGK",
           "points": 5,
           "rank": 11,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8480018",
@@ -100,7 +111,8 @@
           "team": "MTL",
           "points": 5,
           "rank": 12,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8479323",
@@ -108,7 +120,8 @@
           "team": "NYR",
           "points": 4,
           "rank": 13,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8478398",
@@ -116,7 +129,8 @@
           "team": "WPG",
           "points": 4,
           "rank": 14,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8482737",
@@ -124,7 +138,8 @@
           "team": "MTL",
           "points": 4,
           "rank": 15,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8481656",
@@ -132,7 +147,8 @@
           "team": "WSH",
           "points": 4,
           "rank": 16,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8477496",
@@ -140,7 +156,8 @@
           "team": "BOS",
           "points": 4,
           "rank": 17,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8478010",
@@ -148,7 +165,8 @@
           "team": "TBL",
           "points": 4,
           "rank": 18,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8477956",
@@ -156,7 +174,8 @@
           "team": "BOS",
           "points": 4,
           "rank": 19,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         },
         {
           "playerId": "8478420",
@@ -164,7 +183,8 @@
           "team": "DAL",
           "points": 4,
           "rank": 20,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": null
         }
       ]
     },
@@ -178,7 +198,8 @@
           "team": "VGK",
           "points": 15,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 8
         },
         {
           "playerId": "8475913",
@@ -186,7 +207,8 @@
           "team": "VGK",
           "points": 13,
           "rank": 2,
-          "rankDelta": 9
+          "rankDelta": 9,
+          "pointsDelta": 8
         },
         {
           "playerId": "8477946",
@@ -194,7 +216,8 @@
           "team": "DET",
           "points": 11,
           "rank": 3,
-          "rankDelta": 100
+          "rankDelta": 100,
+          "pointsDelta": 9
         },
         {
           "playerId": "8477939",
@@ -202,7 +225,8 @@
           "team": "TOR",
           "points": 11,
           "rank": 4,
-          "rankDelta": 21
+          "rankDelta": 21,
+          "pointsDelta": 7
         },
         {
           "playerId": "8477492",
@@ -210,7 +234,8 @@
           "team": "COL",
           "points": 10,
           "rank": 5,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480039",
@@ -218,7 +243,8 @@
           "team": "COL",
           "points": 10,
           "rank": 6,
-          "rankDelta": -4
+          "rankDelta": -4,
+          "pointsDelta": 4
         },
         {
           "playerId": "8476460",
@@ -226,7 +252,8 @@
           "team": "WPG",
           "points": 9,
           "rank": 7,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478864",
@@ -234,7 +261,8 @@
           "team": "MIN",
           "points": 9,
           "rank": 8,
-          "rankDelta": -5
+          "rankDelta": -5,
+          "pointsDelta": 3
         },
         {
           "playerId": "8481557",
@@ -242,7 +270,8 @@
           "team": "MIN",
           "points": 9,
           "rank": 9,
-          "rankDelta": -5
+          "rankDelta": -5,
+          "pointsDelta": 3
         },
         {
           "playerId": "8477951",
@@ -250,7 +279,8 @@
           "team": "UTA",
           "points": 9,
           "rank": 10,
-          "rankDelta": 140
+          "rankDelta": 140,
+          "pointsDelta": 7
         },
         {
           "playerId": "8476880",
@@ -258,7 +288,8 @@
           "team": "WSH",
           "points": 9,
           "rank": 11,
-          "rankDelta": 114
+          "rankDelta": 114,
+          "pointsDelta": 7
         },
         {
           "playerId": "8471215",
@@ -266,7 +297,8 @@
           "team": "PIT",
           "points": 9,
           "rank": 12,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 4
         },
         {
           "playerId": "8481596",
@@ -274,7 +306,8 @@
           "team": "OTT",
           "points": 8,
           "rank": 13,
-          "rankDelta": -6
+          "rankDelta": -6,
+          "pointsDelta": 3
         },
         {
           "playerId": "8482093",
@@ -282,7 +315,8 @@
           "team": "CAR",
           "points": 8,
           "rank": 14,
-          "rankDelta": 16
+          "rankDelta": 16,
+          "pointsDelta": 5
         },
         {
           "playerId": "8481540",
@@ -290,7 +324,8 @@
           "team": "MTL",
           "points": 8,
           "rank": 15,
-          "rankDelta": 31
+          "rankDelta": 31,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477956",
@@ -298,7 +333,8 @@
           "team": "BOS",
           "points": 8,
           "rank": 16,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478398",
@@ -306,7 +342,8 @@
           "team": "WPG",
           "points": 8,
           "rank": 17,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478440",
@@ -314,7 +351,8 @@
           "team": "WSH",
           "points": 8,
           "rank": 18,
-          "rankDelta": null
+          "rankDelta": null,
+          "pointsDelta": 8
         },
         {
           "playerId": "8482720",
@@ -322,7 +360,8 @@
           "team": "TOR",
           "points": 8,
           "rank": 19,
-          "rankDelta": 285
+          "rankDelta": 285,
+          "pointsDelta": 7
         },
         {
           "playerId": "8478483",
@@ -330,7 +369,8 @@
           "team": "VGK",
           "points": 8,
           "rank": 20,
-          "rankDelta": 127
+          "rankDelta": 127,
+          "pointsDelta": 6
         }
       ]
     },
@@ -344,7 +384,8 @@
           "team": "UTA",
           "points": 16,
           "rank": 1,
-          "rankDelta": 9
+          "rankDelta": 9,
+          "pointsDelta": 7
         },
         {
           "playerId": "8478403",
@@ -352,7 +393,8 @@
           "team": "VGK",
           "points": 16,
           "rank": 2,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 1
         },
         {
           "playerId": "8484801",
@@ -360,7 +402,8 @@
           "team": "SJS",
           "points": 15,
           "rank": 3,
-          "rankDelta": 83
+          "rankDelta": 83,
+          "pointsDelta": 10
         },
         {
           "playerId": "8477492",
@@ -368,7 +411,8 @@
           "team": "COL",
           "points": 14,
           "rank": 4,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478864",
@@ -376,7 +420,8 @@
           "team": "MIN",
           "points": 14,
           "rank": 5,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477939",
@@ -384,7 +429,8 @@
           "team": "TOR",
           "points": 14,
           "rank": 6,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 3
         },
         {
           "playerId": "8471215",
@@ -392,7 +438,8 @@
           "team": "PIT",
           "points": 14,
           "rank": 7,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 5
         },
         {
           "playerId": "8476460",
@@ -400,7 +447,8 @@
           "team": "WPG",
           "points": 13,
           "rank": 8,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8477946",
@@ -408,7 +456,8 @@
           "team": "DET",
           "points": 13,
           "rank": 9,
-          "rankDelta": -6
+          "rankDelta": -6,
+          "pointsDelta": 2
         },
         {
           "playerId": "8477960",
@@ -416,7 +465,8 @@
           "team": "LAK",
           "points": 13,
           "rank": 10,
-          "rankDelta": 18
+          "rankDelta": 18,
+          "pointsDelta": 6
         },
         {
           "playerId": "8477956",
@@ -424,7 +474,8 @@
           "team": "BOS",
           "points": 13,
           "rank": 11,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 5
         },
         {
           "playerId": "8475913",
@@ -432,7 +483,8 @@
           "team": "VGK",
           "points": 13,
           "rank": 12,
-          "rankDelta": -10
+          "rankDelta": -10,
+          "pointsDelta": 0
         },
         {
           "playerId": "8480018",
@@ -440,7 +492,8 @@
           "team": "MTL",
           "points": 13,
           "rank": 13,
-          "rankDelta": 8
+          "rankDelta": 8,
+          "pointsDelta": 5
         },
         {
           "playerId": "8481559",
@@ -448,7 +501,8 @@
           "team": "NJD",
           "points": 12,
           "rank": 14,
-          "rankDelta": 30
+          "rankDelta": 30,
+          "pointsDelta": 6
         },
         {
           "playerId": "8480039",
@@ -456,7 +510,8 @@
           "team": "COL",
           "points": 12,
           "rank": 15,
-          "rankDelta": -9
+          "rankDelta": -9,
+          "pointsDelta": 2
         },
         {
           "playerId": "8475166",
@@ -464,7 +519,8 @@
           "team": "TOR",
           "points": 12,
           "rank": 16,
-          "rankDelta": 9
+          "rankDelta": 9,
+          "pointsDelta": 5
         },
         {
           "playerId": "8479343",
@@ -472,7 +528,8 @@
           "team": "UTA",
           "points": 12,
           "rank": 17,
-          "rankDelta": 14
+          "rankDelta": 14,
+          "pointsDelta": 5
         },
         {
           "playerId": "8478402",
@@ -480,7 +537,8 @@
           "team": "EDM",
           "points": 12,
           "rank": 18,
-          "rankDelta": 17
+          "rankDelta": 17,
+          "pointsDelta": 5
         },
         {
           "playerId": "8483431",
@@ -488,7 +546,8 @@
           "team": "UTA",
           "points": 11,
           "rank": 19,
-          "rankDelta": 155
+          "rankDelta": 155,
+          "pointsDelta": 8
         },
         {
           "playerId": "8477934",
@@ -496,7 +555,8 @@
           "team": "EDM",
           "points": 11,
           "rank": 20,
-          "rankDelta": 44
+          "rankDelta": 44,
+          "pointsDelta": 6
         }
       ]
     },
@@ -510,7 +570,8 @@
           "team": "WPG",
           "points": 20,
           "rank": 1,
-          "rankDelta": 7
+          "rankDelta": 7,
+          "pointsDelta": 7
         },
         {
           "playerId": "8477492",
@@ -518,7 +579,8 @@
           "team": "COL",
           "points": 19,
           "rank": 2,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 5
         },
         {
           "playerId": "8478403",
@@ -526,7 +588,8 @@
           "team": "VGK",
           "points": 19,
           "rank": 3,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8477946",
@@ -534,7 +597,8 @@
           "team": "DET",
           "points": 18,
           "rank": 4,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 5
         },
         {
           "playerId": "8484801",
@@ -542,7 +606,8 @@
           "team": "SJS",
           "points": 18,
           "rank": 5,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480069",
@@ -550,7 +615,8 @@
           "team": "COL",
           "points": 18,
           "rank": 6,
-          "rankDelta": 27
+          "rankDelta": 27,
+          "pointsDelta": 7
         },
         {
           "playerId": "8471215",
@@ -558,7 +624,8 @@
           "team": "PIT",
           "points": 18,
           "rank": 7,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480018",
@@ -566,7 +633,8 @@
           "team": "MTL",
           "points": 18,
           "rank": 8,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480039",
@@ -574,7 +642,8 @@
           "team": "COL",
           "points": 17,
           "rank": 9,
-          "rankDelta": 6
+          "rankDelta": 6,
+          "pointsDelta": 5
         },
         {
           "playerId": "8478398",
@@ -582,7 +651,8 @@
           "team": "WPG",
           "points": 17,
           "rank": 10,
-          "rankDelta": 20
+          "rankDelta": 20,
+          "pointsDelta": 6
         },
         {
           "playerId": "8477956",
@@ -590,7 +660,8 @@
           "team": "BOS",
           "points": 17,
           "rank": 11,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8477951",
@@ -598,7 +669,8 @@
           "team": "UTA",
           "points": 17,
           "rank": 12,
-          "rankDelta": -11
+          "rankDelta": -11,
+          "pointsDelta": 1
         },
         {
           "playerId": "8478402",
@@ -606,7 +678,8 @@
           "team": "EDM",
           "points": 17,
           "rank": 13,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 5
         },
         {
           "playerId": "8481559",
@@ -614,7 +687,8 @@
           "team": "NJD",
           "points": 16,
           "rank": 14,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8477934",
@@ -622,7 +696,8 @@
           "team": "EDM",
           "points": 16,
           "rank": 15,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 5
         },
         {
           "playerId": "8471675",
@@ -630,7 +705,8 @@
           "team": "PIT",
           "points": 16,
           "rank": 16,
-          "rankDelta": 6
+          "rankDelta": 6,
+          "pointsDelta": 5
         },
         {
           "playerId": "8478864",
@@ -638,7 +714,8 @@
           "team": "MIN",
           "points": 16,
           "rank": 17,
-          "rankDelta": -12
+          "rankDelta": -12,
+          "pointsDelta": 2
         },
         {
           "playerId": "8475166",
@@ -646,7 +723,8 @@
           "team": "TOR",
           "points": 16,
           "rank": 18,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 4
         },
         {
           "playerId": "8484153",
@@ -654,7 +732,8 @@
           "team": "ANA",
           "points": 16,
           "rank": 19,
-          "rankDelta": 33
+          "rankDelta": 33,
+          "pointsDelta": 7
         },
         {
           "playerId": "8481540",
@@ -662,7 +741,8 @@
           "team": "MTL",
           "points": 15,
           "rank": 20,
-          "rankDelta": 14
+          "rankDelta": 14,
+          "pointsDelta": 5
         }
       ]
     },
@@ -676,7 +756,8 @@
           "team": "COL",
           "points": 29,
           "rank": 1,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 10
         },
         {
           "playerId": "8484153",
@@ -684,7 +765,8 @@
           "team": "ANA",
           "points": 25,
           "rank": 2,
-          "rankDelta": 17
+          "rankDelta": 17,
+          "pointsDelta": 9
         },
         {
           "playerId": "8484144",
@@ -692,7 +774,8 @@
           "team": "CHI",
           "points": 25,
           "rank": 3,
-          "rankDelta": 18
+          "rankDelta": 18,
+          "pointsDelta": 10
         },
         {
           "playerId": "8484801",
@@ -700,7 +783,8 @@
           "team": "SJS",
           "points": 24,
           "rank": 4,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 6
         },
         {
           "playerId": "8477939",
@@ -708,7 +792,8 @@
           "team": "TOR",
           "points": 23,
           "rank": 5,
-          "rankDelta": 21
+          "rankDelta": 21,
+          "pointsDelta": 8
         },
         {
           "playerId": "8478864",
@@ -716,7 +801,8 @@
           "team": "MIN",
           "points": 22,
           "rank": 6,
-          "rankDelta": 11
+          "rankDelta": 11,
+          "pointsDelta": 6
         },
         {
           "playerId": "8478403",
@@ -724,7 +810,8 @@
           "team": "VGK",
           "points": 22,
           "rank": 7,
-          "rankDelta": -4
+          "rankDelta": -4,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480069",
@@ -732,7 +819,8 @@
           "team": "COL",
           "points": 22,
           "rank": 8,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478402",
@@ -740,7 +828,8 @@
           "team": "EDM",
           "points": 22,
           "rank": 9,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 5
         },
         {
           "playerId": "8475166",
@@ -748,7 +837,8 @@
           "team": "TOR",
           "points": 21,
           "rank": 10,
-          "rankDelta": 8
+          "rankDelta": 8,
+          "pointsDelta": 5
         },
         {
           "playerId": "8476460",
@@ -756,7 +846,8 @@
           "team": "WPG",
           "points": 21,
           "rank": 11,
-          "rankDelta": -10
+          "rankDelta": -10,
+          "pointsDelta": 1
         },
         {
           "playerId": "8478420",
@@ -764,7 +855,8 @@
           "team": "DAL",
           "points": 21,
           "rank": 12,
-          "rankDelta": 17
+          "rankDelta": 17,
+          "pointsDelta": 7
         },
         {
           "playerId": "8471215",
@@ -772,7 +864,8 @@
           "team": "PIT",
           "points": 21,
           "rank": 13,
-          "rankDelta": -6
+          "rankDelta": -6,
+          "pointsDelta": 3
         },
         {
           "playerId": "8483445",
@@ -780,7 +873,8 @@
           "team": "ANA",
           "points": 20,
           "rank": 14,
-          "rankDelta": 28
+          "rankDelta": 28,
+          "pointsDelta": 8
         },
         {
           "playerId": "8471675",
@@ -788,7 +882,8 @@
           "team": "PIT",
           "points": 20,
           "rank": 15,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8482740",
@@ -796,7 +891,8 @@
           "team": "DAL",
           "points": 20,
           "rank": 16,
-          "rankDelta": 41
+          "rankDelta": 41,
+          "pointsDelta": 9
         },
         {
           "playerId": "8482720",
@@ -804,7 +900,8 @@
           "team": "TOR",
           "points": 20,
           "rank": 17,
-          "rankDelta": 8
+          "rankDelta": 8,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480018",
@@ -812,7 +909,8 @@
           "team": "MTL",
           "points": 20,
           "rank": 18,
-          "rankDelta": -10
+          "rankDelta": -10,
+          "pointsDelta": 2
         },
         {
           "playerId": "8477946",
@@ -820,7 +918,8 @@
           "team": "DET",
           "points": 19,
           "rank": 19,
-          "rankDelta": -15
+          "rankDelta": -15,
+          "pointsDelta": 1
         },
         {
           "playerId": "8480039",
@@ -828,7 +927,8 @@
           "team": "COL",
           "points": 19,
           "rank": 20,
-          "rankDelta": -11
+          "rankDelta": -11,
+          "pointsDelta": 2
         }
       ]
     },
@@ -842,7 +942,8 @@
           "team": "COL",
           "points": 33,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478402",
@@ -850,7 +951,8 @@
           "team": "EDM",
           "points": 30,
           "rank": 2,
-          "rankDelta": 7
+          "rankDelta": 7,
+          "pointsDelta": 8
         },
         {
           "playerId": "8484801",
@@ -858,7 +960,8 @@
           "team": "SJS",
           "points": 27,
           "rank": 3,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8477956",
@@ -866,7 +969,8 @@
           "team": "BOS",
           "points": 26,
           "rank": 4,
-          "rankDelta": 18
+          "rankDelta": 18,
+          "pointsDelta": 7
         },
         {
           "playerId": "8484153",
@@ -874,7 +978,8 @@
           "team": "ANA",
           "points": 26,
           "rank": 5,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 1
         },
         {
           "playerId": "8484144",
@@ -882,7 +987,8 @@
           "team": "CHI",
           "points": 26,
           "rank": 6,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 1
         },
         {
           "playerId": "8478420",
@@ -890,7 +996,8 @@
           "team": "DAL",
           "points": 26,
           "rank": 7,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477939",
@@ -898,7 +1005,8 @@
           "team": "TOR",
           "points": 26,
           "rank": 8,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480039",
@@ -906,7 +1014,8 @@
           "team": "COL",
           "points": 25,
           "rank": 9,
-          "rankDelta": 11
+          "rankDelta": 11,
+          "pointsDelta": 6
         },
         {
           "playerId": "8480069",
@@ -914,7 +1023,8 @@
           "team": "COL",
           "points": 25,
           "rank": 10,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 3
         },
         {
           "playerId": "8475166",
@@ -922,7 +1032,8 @@
           "team": "TOR",
           "points": 24,
           "rank": 11,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8476460",
@@ -930,7 +1041,8 @@
           "team": "WPG",
           "points": 24,
           "rank": 12,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478403",
@@ -938,7 +1050,8 @@
           "team": "VGK",
           "points": 24,
           "rank": 13,
-          "rankDelta": -6
+          "rankDelta": -6,
+          "pointsDelta": 2
         },
         {
           "playerId": "8477934",
@@ -946,7 +1059,8 @@
           "team": "EDM",
           "points": 23,
           "rank": 14,
-          "rankDelta": 13
+          "rankDelta": 13,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477500",
@@ -954,7 +1068,8 @@
           "team": "NYI",
           "points": 23,
           "rank": 15,
-          "rankDelta": 10
+          "rankDelta": 10,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477946",
@@ -962,7 +1077,8 @@
           "team": "DET",
           "points": 23,
           "rank": 16,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478864",
@@ -970,7 +1086,8 @@
           "team": "MIN",
           "points": 23,
           "rank": 17,
-          "rankDelta": -11
+          "rankDelta": -11,
+          "pointsDelta": 1
         },
         {
           "playerId": "8480027",
@@ -978,7 +1095,8 @@
           "team": "DAL",
           "points": 23,
           "rank": 18,
-          "rankDelta": 44
+          "rankDelta": 44,
+          "pointsDelta": 9
         },
         {
           "playerId": "8471215",
@@ -986,7 +1104,8 @@
           "team": "PIT",
           "points": 23,
           "rank": 19,
-          "rankDelta": -6
+          "rankDelta": -6,
+          "pointsDelta": 2
         },
         {
           "playerId": "8478398",
@@ -994,7 +1113,8 @@
           "team": "WPG",
           "points": 22,
           "rank": 20,
-          "rankDelta": 8
+          "rankDelta": 8,
+          "pointsDelta": 4
         }
       ]
     },
@@ -1008,7 +1128,8 @@
           "team": "COL",
           "points": 37,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8484801",
@@ -1016,7 +1137,8 @@
           "team": "SJS",
           "points": 34,
           "rank": 2,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 7
         },
         {
           "playerId": "8478402",
@@ -1024,7 +1146,8 @@
           "team": "EDM",
           "points": 33,
           "rank": 3,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8484144",
@@ -1032,7 +1155,8 @@
           "team": "CHI",
           "points": 31,
           "rank": 4,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477956",
@@ -1040,7 +1164,8 @@
           "team": "BOS",
           "points": 29,
           "rank": 5,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8484153",
@@ -1048,7 +1173,8 @@
           "team": "ANA",
           "points": 29,
           "rank": 6,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478403",
@@ -1056,7 +1182,8 @@
           "team": "VGK",
           "points": 29,
           "rank": 7,
-          "rankDelta": 6
+          "rankDelta": 6,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477939",
@@ -1064,7 +1191,8 @@
           "team": "TOR",
           "points": 29,
           "rank": 8,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480069",
@@ -1072,7 +1200,8 @@
           "team": "COL",
           "points": 29,
           "rank": 9,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8477934",
@@ -1080,7 +1209,8 @@
           "team": "EDM",
           "points": 28,
           "rank": 10,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480027",
@@ -1088,7 +1218,8 @@
           "team": "DAL",
           "points": 28,
           "rank": 11,
-          "rankDelta": 7
+          "rankDelta": 7,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480039",
@@ -1096,7 +1227,8 @@
           "team": "COL",
           "points": 28,
           "rank": 12,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 3
         },
         {
           "playerId": "8476460",
@@ -1104,7 +1236,8 @@
           "team": "WPG",
           "points": 28,
           "rank": 13,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478420",
@@ -1112,7 +1245,8 @@
           "team": "DAL",
           "points": 28,
           "rank": 14,
-          "rankDelta": -7
+          "rankDelta": -7,
+          "pointsDelta": 2
         },
         {
           "playerId": "8478864",
@@ -1120,7 +1254,8 @@
           "team": "MIN",
           "points": 27,
           "rank": 15,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 4
         },
         {
           "playerId": "8475166",
@@ -1128,7 +1263,8 @@
           "team": "TOR",
           "points": 27,
           "rank": 16,
-          "rankDelta": -5
+          "rankDelta": -5,
+          "pointsDelta": 3
         },
         {
           "playerId": "8483445",
@@ -1136,7 +1272,8 @@
           "team": "ANA",
           "points": 26,
           "rank": 17,
-          "rankDelta": 6
+          "rankDelta": 6,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477500",
@@ -1144,7 +1281,8 @@
           "team": "NYI",
           "points": 25,
           "rank": 18,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 2
         },
         {
           "playerId": "8481557",
@@ -1152,7 +1290,8 @@
           "team": "MIN",
           "points": 25,
           "rank": 19,
-          "rankDelta": 7
+          "rankDelta": 7,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478398",
@@ -1160,7 +1299,8 @@
           "team": "WPG",
           "points": 25,
           "rank": 20,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         }
       ]
     },
@@ -1174,7 +1314,8 @@
           "team": "COL",
           "points": 44,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 7
         },
         {
           "playerId": "8484144",
@@ -1182,7 +1323,8 @@
           "team": "CHI",
           "points": 37,
           "rank": 2,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 6
         },
         {
           "playerId": "8484801",
@@ -1190,7 +1332,8 @@
           "team": "SJS",
           "points": 37,
           "rank": 3,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478402",
@@ -1198,7 +1341,8 @@
           "team": "EDM",
           "points": 36,
           "rank": 4,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480027",
@@ -1206,7 +1350,8 @@
           "team": "DAL",
           "points": 35,
           "rank": 5,
-          "rankDelta": 6
+          "rankDelta": 6,
+          "pointsDelta": 7
         },
         {
           "playerId": "8484153",
@@ -1214,7 +1359,8 @@
           "team": "ANA",
           "points": 34,
           "rank": 6,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480039",
@@ -1222,7 +1368,8 @@
           "team": "COL",
           "points": 33,
           "rank": 7,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 5
         },
         {
           "playerId": "8478420",
@@ -1230,7 +1377,8 @@
           "team": "DAL",
           "points": 33,
           "rank": 8,
-          "rankDelta": 6
+          "rankDelta": 6,
+          "pointsDelta": 5
         },
         {
           "playerId": "8478403",
@@ -1238,7 +1386,8 @@
           "team": "VGK",
           "points": 32,
           "rank": 9,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 3
         },
         {
           "playerId": "8476453",
@@ -1246,7 +1395,8 @@
           "team": "TBL",
           "points": 32,
           "rank": 10,
-          "rankDelta": 22
+          "rankDelta": 22,
+          "pointsDelta": 10
         },
         {
           "playerId": "8477939",
@@ -1254,7 +1404,8 @@
           "team": "TOR",
           "points": 32,
           "rank": 11,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480069",
@@ -1262,7 +1413,8 @@
           "team": "COL",
           "points": 32,
           "rank": 12,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478864",
@@ -1270,7 +1422,8 @@
           "team": "MIN",
           "points": 31,
           "rank": 13,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 4
         },
         {
           "playerId": "8477934",
@@ -1278,7 +1431,8 @@
           "team": "EDM",
           "points": 31,
           "rank": 14,
-          "rankDelta": -4
+          "rankDelta": -4,
+          "pointsDelta": 3
         },
         {
           "playerId": "8476460",
@@ -1286,7 +1440,8 @@
           "team": "WPG",
           "points": 31,
           "rank": 15,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 3
         },
         {
           "playerId": "8482740",
@@ -1294,7 +1449,8 @@
           "team": "DAL",
           "points": 30,
           "rank": 16,
-          "rankDelta": 24
+          "rankDelta": 24,
+          "pointsDelta": 9
         },
         {
           "playerId": "8483445",
@@ -1302,7 +1458,8 @@
           "team": "ANA",
           "points": 30,
           "rank": 17,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8481557",
@@ -1310,7 +1467,8 @@
           "team": "MIN",
           "points": 29,
           "rank": 18,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8476880",
@@ -1318,7 +1476,8 @@
           "team": "WSH",
           "points": 29,
           "rank": 19,
-          "rankDelta": 20
+          "rankDelta": 20,
+          "pointsDelta": 8
         },
         {
           "playerId": "8477946",
@@ -1326,7 +1485,8 @@
           "team": "DET",
           "points": 29,
           "rank": 20,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 5
         }
       ]
     },
@@ -1340,7 +1500,8 @@
           "team": "COL",
           "points": 49,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 5
         },
         {
           "playerId": "8484801",
@@ -1348,7 +1509,8 @@
           "team": "SJS",
           "points": 43,
           "rank": 2,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 6
         },
         {
           "playerId": "8478402",
@@ -1356,7 +1518,8 @@
           "team": "EDM",
           "points": 42,
           "rank": 3,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 6
         },
         {
           "playerId": "8484144",
@@ -1364,7 +1527,8 @@
           "team": "CHI",
           "points": 40,
           "rank": 4,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480039",
@@ -1372,7 +1536,8 @@
           "team": "COL",
           "points": 39,
           "rank": 5,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 6
         },
         {
           "playerId": "8478420",
@@ -1380,7 +1545,8 @@
           "team": "DAL",
           "points": 39,
           "rank": 6,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 6
         },
         {
           "playerId": "8480027",
@@ -1388,7 +1554,8 @@
           "team": "DAL",
           "points": 38,
           "rank": 7,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 3
         },
         {
           "playerId": "8484153",
@@ -1396,7 +1563,8 @@
           "team": "ANA",
           "points": 38,
           "rank": 8,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 4
         },
         {
           "playerId": "8477934",
@@ -1404,7 +1572,8 @@
           "team": "EDM",
           "points": 37,
           "rank": 9,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 6
         },
         {
           "playerId": "8476460",
@@ -1412,7 +1581,8 @@
           "team": "WPG",
           "points": 36,
           "rank": 10,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 5
         },
         {
           "playerId": "8478403",
@@ -1420,7 +1590,8 @@
           "team": "VGK",
           "points": 36,
           "rank": 11,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478398",
@@ -1428,7 +1599,8 @@
           "team": "WPG",
           "points": 35,
           "rank": 12,
-          "rankDelta": 9
+          "rankDelta": 9,
+          "pointsDelta": 6
         },
         {
           "playerId": "8480069",
@@ -1436,7 +1608,8 @@
           "team": "COL",
           "points": 35,
           "rank": 13,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8482740",
@@ -1444,7 +1617,8 @@
           "team": "DAL",
           "points": 34,
           "rank": 14,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 4
         },
         {
           "playerId": "8476453",
@@ -1452,7 +1626,8 @@
           "team": "TBL",
           "points": 34,
           "rank": 15,
-          "rankDelta": -5
+          "rankDelta": -5,
+          "pointsDelta": 2
         },
         {
           "playerId": "8483445",
@@ -1460,7 +1635,8 @@
           "team": "ANA",
           "points": 33,
           "rank": 16,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8479987",
@@ -1468,7 +1644,8 @@
           "team": "BOS",
           "points": 32,
           "rank": 17,
-          "rankDelta": 14
+          "rankDelta": 14,
+          "pointsDelta": 6
         },
         {
           "playerId": "8478864",
@@ -1476,7 +1653,8 @@
           "team": "MIN",
           "points": 32,
           "rank": 18,
-          "rankDelta": -5
+          "rankDelta": -5,
+          "pointsDelta": 1
         },
         {
           "playerId": "8476880",
@@ -1484,7 +1662,8 @@
           "team": "WSH",
           "points": 32,
           "rank": 19,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8477939",
@@ -1492,7 +1671,8 @@
           "team": "TOR",
           "points": 32,
           "rank": 20,
-          "rankDelta": -9
+          "rankDelta": -9,
+          "pointsDelta": 0
         }
       ]
     },
@@ -1506,7 +1686,8 @@
           "team": "COL",
           "points": 55,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 6
         },
         {
           "playerId": "8478402",
@@ -1514,7 +1695,8 @@
           "team": "EDM",
           "points": 52,
           "rank": 2,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 10
         },
         {
           "playerId": "8484801",
@@ -1522,7 +1704,8 @@
           "team": "SJS",
           "points": 47,
           "rank": 3,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8484144",
@@ -1530,7 +1713,8 @@
           "team": "CHI",
           "points": 44,
           "rank": 4,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8477934",
@@ -1538,7 +1722,8 @@
           "team": "EDM",
           "points": 43,
           "rank": 5,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 6
         },
         {
           "playerId": "8480039",
@@ -1546,7 +1731,8 @@
           "team": "COL",
           "points": 43,
           "rank": 6,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478420",
@@ -1554,7 +1740,8 @@
           "team": "DAL",
           "points": 42,
           "rank": 7,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8476453",
@@ -1562,7 +1749,8 @@
           "team": "TBL",
           "points": 42,
           "rank": 8,
-          "rankDelta": 7
+          "rankDelta": 7,
+          "pointsDelta": 8
         },
         {
           "playerId": "8478403",
@@ -1570,7 +1758,8 @@
           "team": "VGK",
           "points": 41,
           "rank": 9,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480027",
@@ -1578,7 +1767,8 @@
           "team": "DAL",
           "points": 40,
           "rank": 10,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 2
         },
         {
           "playerId": "8484153",
@@ -1586,7 +1776,8 @@
           "team": "ANA",
           "points": 40,
           "rank": 11,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 2
         },
         {
           "playerId": "8476460",
@@ -1594,7 +1785,8 @@
           "team": "WPG",
           "points": 40,
           "rank": 12,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478398",
@@ -1602,7 +1794,8 @@
           "team": "WPG",
           "points": 40,
           "rank": 13,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480069",
@@ -1610,7 +1803,8 @@
           "team": "COL",
           "points": 38,
           "rank": 14,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478864",
@@ -1618,7 +1812,8 @@
           "team": "MIN",
           "points": 37,
           "rank": 15,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 5
         },
         {
           "playerId": "8479337",
@@ -1626,7 +1821,8 @@
           "team": "DET",
           "points": 37,
           "rank": 16,
-          "rankDelta": 13
+          "rankDelta": 13,
+          "pointsDelta": 7
         },
         {
           "playerId": "8481557",
@@ -1634,7 +1830,8 @@
           "team": "MIN",
           "points": 37,
           "rank": 17,
-          "rankDelta": 8
+          "rankDelta": 8,
+          "pointsDelta": 6
         },
         {
           "playerId": "8482740",
@@ -1642,7 +1839,8 @@
           "team": "DAL",
           "points": 37,
           "rank": 18,
-          "rankDelta": -4
+          "rankDelta": -4,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480018",
@@ -1650,7 +1848,8 @@
           "team": "MTL",
           "points": 37,
           "rank": 19,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477956",
@@ -1658,7 +1857,8 @@
           "team": "BOS",
           "points": 36,
           "rank": 20,
-          "rankDelta": 16
+          "rankDelta": 16,
+          "pointsDelta": 7
         }
       ]
     },
@@ -1672,7 +1872,8 @@
           "team": "EDM",
           "points": 62,
           "rank": 1,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 10
         },
         {
           "playerId": "8477492",
@@ -1680,7 +1881,8 @@
           "team": "COL",
           "points": 61,
           "rank": 2,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 6
         },
         {
           "playerId": "8484801",
@@ -1688,7 +1890,8 @@
           "team": "SJS",
           "points": 54,
           "rank": 3,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 7
         },
         {
           "playerId": "8477934",
@@ -1696,7 +1899,8 @@
           "team": "EDM",
           "points": 52,
           "rank": 4,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 9
         },
         {
           "playerId": "8478420",
@@ -1704,7 +1908,8 @@
           "team": "DAL",
           "points": 49,
           "rank": 5,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 7
         },
         {
           "playerId": "8480039",
@@ -1712,7 +1917,8 @@
           "team": "COL",
           "points": 47,
           "rank": 6,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480027",
@@ -1720,7 +1926,8 @@
           "team": "DAL",
           "points": 44,
           "rank": 7,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 4
         },
         {
           "playerId": "8484144",
@@ -1728,7 +1935,8 @@
           "team": "CHI",
           "points": 44,
           "rank": 8,
-          "rankDelta": -4
+          "rankDelta": -4,
+          "pointsDelta": 0
         },
         {
           "playerId": "8481557",
@@ -1736,7 +1944,8 @@
           "team": "MIN",
           "points": 43,
           "rank": 9,
-          "rankDelta": 8
+          "rankDelta": 8,
+          "pointsDelta": 6
         },
         {
           "playerId": "8478398",
@@ -1744,7 +1953,8 @@
           "team": "WPG",
           "points": 43,
           "rank": 10,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 3
         },
         {
           "playerId": "8476460",
@@ -1752,7 +1962,8 @@
           "team": "WPG",
           "points": 43,
           "rank": 11,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8476453",
@@ -1760,7 +1971,8 @@
           "team": "TBL",
           "points": 43,
           "rank": 12,
-          "rankDelta": -4
+          "rankDelta": -4,
+          "pointsDelta": 1
         },
         {
           "playerId": "8480069",
@@ -1768,7 +1980,8 @@
           "team": "COL",
           "points": 43,
           "rank": 13,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 5
         },
         {
           "playerId": "8478864",
@@ -1776,7 +1989,8 @@
           "team": "MIN",
           "points": 42,
           "rank": 14,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 5
         },
         {
           "playerId": "8482740",
@@ -1784,7 +1998,8 @@
           "team": "DAL",
           "points": 41,
           "rank": 15,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 4
         },
         {
           "playerId": "8484153",
@@ -1792,7 +2007,8 @@
           "team": "ANA",
           "points": 41,
           "rank": 16,
-          "rankDelta": -5
+          "rankDelta": -5,
+          "pointsDelta": 1
         },
         {
           "playerId": "8478403",
@@ -1800,7 +2016,8 @@
           "team": "VGK",
           "points": 41,
           "rank": 17,
-          "rankDelta": -8
+          "rankDelta": -8,
+          "pointsDelta": 0
         },
         {
           "playerId": "8479337",
@@ -1808,7 +2025,8 @@
           "team": "DET",
           "points": 40,
           "rank": 18,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 3
         },
         {
           "playerId": "8473419",
@@ -1816,7 +2034,8 @@
           "team": "FLA",
           "points": 40,
           "rank": 19,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 6
         },
         {
           "playerId": "8478460",
@@ -1824,7 +2043,8 @@
           "team": "CBJ",
           "points": 40,
           "rank": 20,
-          "rankDelta": 12
+          "rankDelta": 12,
+          "pointsDelta": 7
         }
       ]
     },
@@ -1838,7 +2058,8 @@
           "team": "EDM",
           "points": 68,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 6
         },
         {
           "playerId": "8477492",
@@ -1846,7 +2067,8 @@
           "team": "COL",
           "points": 64,
           "rank": 2,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8484801",
@@ -1854,7 +2076,8 @@
           "team": "SJS",
           "points": 57,
           "rank": 3,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8477934",
@@ -1862,7 +2085,8 @@
           "team": "EDM",
           "points": 56,
           "rank": 4,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478420",
@@ -1870,7 +2094,8 @@
           "team": "DAL",
           "points": 54,
           "rank": 5,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480039",
@@ -1878,7 +2103,8 @@
           "team": "COL",
           "points": 49,
           "rank": 6,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 2
         },
         {
           "playerId": "8476453",
@@ -1886,7 +2112,8 @@
           "team": "TBL",
           "points": 49,
           "rank": 7,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 6
         },
         {
           "playerId": "8478864",
@@ -1894,7 +2121,8 @@
           "team": "MIN",
           "points": 46,
           "rank": 8,
-          "rankDelta": 6
+          "rankDelta": 6,
+          "pointsDelta": 4
         },
         {
           "playerId": "8481557",
@@ -1902,7 +2130,8 @@
           "team": "MIN",
           "points": 45,
           "rank": 9,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 2
         },
         {
           "playerId": "8480027",
@@ -1910,7 +2139,8 @@
           "team": "DAL",
           "points": 45,
           "rank": 10,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 1
         },
         {
           "playerId": "8482740",
@@ -1918,7 +2148,8 @@
           "team": "DAL",
           "points": 45,
           "rank": 11,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478398",
@@ -1926,7 +2157,8 @@
           "team": "WPG",
           "points": 45,
           "rank": 12,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 2
         },
         {
           "playerId": "8476460",
@@ -1934,7 +2166,8 @@
           "team": "WPG",
           "points": 45,
           "rank": 13,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 2
         },
         {
           "playerId": "8484144",
@@ -1942,7 +2175,8 @@
           "team": "CHI",
           "points": 44,
           "rank": 14,
-          "rankDelta": -6
+          "rankDelta": -6,
+          "pointsDelta": 0
         },
         {
           "playerId": "8480069",
@@ -1950,7 +2184,8 @@
           "team": "COL",
           "points": 43,
           "rank": 15,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 0
         },
         {
           "playerId": "8473419",
@@ -1958,7 +2193,8 @@
           "team": "FLA",
           "points": 42,
           "rank": 16,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 2
         },
         {
           "playerId": "8484153",
@@ -1966,7 +2202,8 @@
           "team": "ANA",
           "points": 42,
           "rank": 17,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 1
         },
         {
           "playerId": "8482078",
@@ -1974,7 +2211,8 @@
           "team": "DET",
           "points": 42,
           "rank": 18,
-          "rankDelta": 7
+          "rankDelta": 7,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480018",
@@ -1982,7 +2220,8 @@
           "team": "MTL",
           "points": 42,
           "rank": 19,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 2
         },
         {
           "playerId": "8477956",
@@ -1990,7 +2229,8 @@
           "team": "BOS",
           "points": 41,
           "rank": 20,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 2
         }
       ]
     },
@@ -2004,7 +2244,8 @@
           "team": "COL",
           "points": 74,
           "rank": 1,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 10
         },
         {
           "playerId": "8478402",
@@ -2012,7 +2253,8 @@
           "team": "EDM",
           "points": 72,
           "rank": 2,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8484801",
@@ -2020,7 +2262,8 @@
           "team": "SJS",
           "points": 63,
           "rank": 3,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 6
         },
         {
           "playerId": "8476453",
@@ -2028,7 +2271,8 @@
           "team": "TBL",
           "points": 59,
           "rank": 4,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 10
         },
         {
           "playerId": "8477934",
@@ -2036,7 +2280,8 @@
           "team": "EDM",
           "points": 57,
           "rank": 5,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 1
         },
         {
           "playerId": "8478420",
@@ -2044,7 +2289,8 @@
           "team": "DAL",
           "points": 57,
           "rank": 6,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480039",
@@ -2052,7 +2298,8 @@
           "team": "COL",
           "points": 53,
           "rank": 7,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480027",
@@ -2060,7 +2307,8 @@
           "team": "DAL",
           "points": 49,
           "rank": 8,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478864",
@@ -2068,7 +2316,8 @@
           "team": "MIN",
           "points": 49,
           "rank": 9,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8481557",
@@ -2076,7 +2325,8 @@
           "team": "MIN",
           "points": 48,
           "rank": 10,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8482740",
@@ -2084,7 +2334,8 @@
           "team": "DAL",
           "points": 48,
           "rank": 11,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8476460",
@@ -2092,7 +2343,8 @@
           "team": "WPG",
           "points": 48,
           "rank": 12,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478398",
@@ -2100,7 +2352,8 @@
           "team": "WPG",
           "points": 48,
           "rank": 13,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8471675",
@@ -2108,7 +2361,8 @@
           "team": "PIT",
           "points": 47,
           "rank": 14,
-          "rankDelta": 13
+          "rankDelta": 13,
+          "pointsDelta": 8
         },
         {
           "playerId": "8480069",
@@ -2116,7 +2370,8 @@
           "team": "COL",
           "points": 47,
           "rank": 15,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8473419",
@@ -2124,7 +2379,8 @@
           "team": "FLA",
           "points": 46,
           "rank": 16,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8477956",
@@ -2132,7 +2388,8 @@
           "team": "BOS",
           "points": 46,
           "rank": 17,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480018",
@@ -2140,7 +2397,8 @@
           "team": "MTL",
           "points": 46,
           "rank": 18,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8477933",
@@ -2148,7 +2406,8 @@
           "team": "FLA",
           "points": 44,
           "rank": 19,
-          "rankDelta": 9
+          "rankDelta": 9,
+          "pointsDelta": 5
         },
         {
           "playerId": "8484144",
@@ -2156,7 +2415,8 @@
           "team": "CHI",
           "points": 44,
           "rank": 20,
-          "rankDelta": -6
+          "rankDelta": -6,
+          "pointsDelta": 0
         }
       ]
     },
@@ -2170,7 +2430,8 @@
           "team": "COL",
           "points": 78,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478402",
@@ -2178,7 +2439,8 @@
           "team": "EDM",
           "points": 78,
           "rank": 2,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 6
         },
         {
           "playerId": "8484801",
@@ -2186,7 +2448,8 @@
           "team": "SJS",
           "points": 70,
           "rank": 3,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 7
         },
         {
           "playerId": "8476453",
@@ -2194,7 +2457,8 @@
           "team": "TBL",
           "points": 65,
           "rank": 4,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 6
         },
         {
           "playerId": "8477934",
@@ -2202,7 +2466,8 @@
           "team": "EDM",
           "points": 63,
           "rank": 5,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 6
         },
         {
           "playerId": "8478420",
@@ -2210,7 +2475,8 @@
           "team": "DAL",
           "points": 61,
           "rank": 6,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480039",
@@ -2218,7 +2484,8 @@
           "team": "COL",
           "points": 55,
           "rank": 7,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 2
         },
         {
           "playerId": "8477956",
@@ -2226,7 +2493,8 @@
           "team": "BOS",
           "points": 55,
           "rank": 8,
-          "rankDelta": 9
+          "rankDelta": 9,
+          "pointsDelta": 9
         },
         {
           "playerId": "8480027",
@@ -2234,7 +2502,8 @@
           "team": "DAL",
           "points": 54,
           "rank": 9,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 5
         },
         {
           "playerId": "8478864",
@@ -2242,7 +2511,8 @@
           "team": "MIN",
           "points": 52,
           "rank": 10,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8476460",
@@ -2250,7 +2520,8 @@
           "team": "WPG",
           "points": 52,
           "rank": 11,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478398",
@@ -2258,7 +2529,8 @@
           "team": "WPG",
           "points": 52,
           "rank": 12,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480069",
@@ -2266,7 +2538,8 @@
           "team": "COL",
           "points": 51,
           "rank": 13,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 4
         },
         {
           "playerId": "8481557",
@@ -2274,7 +2547,8 @@
           "team": "MIN",
           "points": 50,
           "rank": 14,
-          "rankDelta": -4
+          "rankDelta": -4,
+          "pointsDelta": 2
         },
         {
           "playerId": "8482740",
@@ -2282,7 +2556,8 @@
           "team": "DAL",
           "points": 50,
           "rank": 15,
-          "rankDelta": -4
+          "rankDelta": -4,
+          "pointsDelta": 2
         },
         {
           "playerId": "8471675",
@@ -2290,7 +2565,8 @@
           "team": "PIT",
           "points": 49,
           "rank": 16,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 2
         },
         {
           "playerId": "8478550",
@@ -2298,7 +2574,8 @@
           "team": "NYR",
           "points": 49,
           "rank": 17,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 5
         },
         {
           "playerId": "8478403",
@@ -2306,7 +2583,8 @@
           "team": "VGK",
           "points": 48,
           "rank": 18,
-          "rankDelta": 12
+          "rankDelta": 12,
+          "pointsDelta": 6
         },
         {
           "playerId": "8482078",
@@ -2314,7 +2592,8 @@
           "team": "DET",
           "points": 48,
           "rank": 19,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480018",
@@ -2322,7 +2601,8 @@
           "team": "MTL",
           "points": 48,
           "rank": 20,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 2
         }
       ]
     },
@@ -2336,7 +2616,8 @@
           "team": "EDM",
           "points": 85,
           "rank": 1,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 7
         },
         {
           "playerId": "8477492",
@@ -2344,7 +2625,8 @@
           "team": "COL",
           "points": 82,
           "rank": 2,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8484801",
@@ -2352,7 +2634,8 @@
           "team": "SJS",
           "points": 72,
           "rank": 3,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 2
         },
         {
           "playerId": "8476453",
@@ -2360,7 +2643,8 @@
           "team": "TBL",
           "points": 70,
           "rank": 4,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477934",
@@ -2368,7 +2652,8 @@
           "team": "EDM",
           "points": 67,
           "rank": 5,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478420",
@@ -2376,7 +2661,8 @@
           "team": "DAL",
           "points": 63,
           "rank": 6,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 2
         },
         {
           "playerId": "8477956",
@@ -2384,7 +2670,8 @@
           "team": "BOS",
           "points": 59,
           "rank": 7,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8476460",
@@ -2392,7 +2679,8 @@
           "team": "WPG",
           "points": 58,
           "rank": 8,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 6
         },
         {
           "playerId": "8480039",
@@ -2400,7 +2688,8 @@
           "team": "COL",
           "points": 58,
           "rank": 9,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480027",
@@ -2408,7 +2697,8 @@
           "team": "DAL",
           "points": 56,
           "rank": 10,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 2
         },
         {
           "playerId": "8478398",
@@ -2416,7 +2706,8 @@
           "team": "WPG",
           "points": 56,
           "rank": 11,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478403",
@@ -2424,7 +2715,8 @@
           "team": "VGK",
           "points": 56,
           "rank": 12,
-          "rankDelta": 6
+          "rankDelta": 6,
+          "pointsDelta": 8
         },
         {
           "playerId": "8478864",
@@ -2432,7 +2724,8 @@
           "team": "MIN",
           "points": 55,
           "rank": 13,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478550",
@@ -2440,7 +2733,8 @@
           "team": "NYR",
           "points": 54,
           "rank": 14,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480018",
@@ -2448,7 +2742,8 @@
           "team": "MTL",
           "points": 54,
           "rank": 15,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 6
         },
         {
           "playerId": "8471675",
@@ -2456,7 +2751,8 @@
           "team": "PIT",
           "points": 53,
           "rank": 16,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8482740",
@@ -2464,7 +2760,8 @@
           "team": "DAL",
           "points": 53,
           "rank": 17,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 3
         },
         {
           "playerId": "8482078",
@@ -2472,7 +2769,8 @@
           "team": "DET",
           "points": 53,
           "rank": 18,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480069",
@@ -2480,7 +2778,8 @@
           "team": "COL",
           "points": 53,
           "rank": 19,
-          "rankDelta": -6
+          "rankDelta": -6,
+          "pointsDelta": 2
         },
         {
           "playerId": "8479337",
@@ -2488,7 +2787,8 @@
           "team": "DET",
           "points": 52,
           "rank": 20,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 6
         }
       ]
     },
@@ -2502,7 +2802,8 @@
           "team": "EDM",
           "points": 90,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477492",
@@ -2510,7 +2811,8 @@
           "team": "COL",
           "points": 88,
           "rank": 2,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 6
         },
         {
           "playerId": "8476453",
@@ -2518,7 +2820,8 @@
           "team": "TBL",
           "points": 78,
           "rank": 3,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 8
         },
         {
           "playerId": "8484801",
@@ -2526,7 +2829,8 @@
           "team": "SJS",
           "points": 74,
           "rank": 4,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 2
         },
         {
           "playerId": "8477934",
@@ -2534,7 +2838,8 @@
           "team": "EDM",
           "points": 70,
           "rank": 5,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478864",
@@ -2542,7 +2847,8 @@
           "team": "MIN",
           "points": 64,
           "rank": 6,
-          "rankDelta": 7
+          "rankDelta": 7,
+          "pointsDelta": 9
         },
         {
           "playerId": "8477956",
@@ -2550,7 +2856,8 @@
           "team": "BOS",
           "points": 64,
           "rank": 7,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 5
         },
         {
           "playerId": "8478420",
@@ -2558,7 +2865,8 @@
           "team": "DAL",
           "points": 63,
           "rank": 8,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 0
         },
         {
           "playerId": "8480039",
@@ -2566,7 +2874,8 @@
           "team": "COL",
           "points": 62,
           "rank": 9,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8476460",
@@ -2574,7 +2883,8 @@
           "team": "WPG",
           "points": 61,
           "rank": 10,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478403",
@@ -2582,7 +2892,8 @@
           "team": "VGK",
           "points": 61,
           "rank": 11,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480027",
@@ -2590,7 +2901,8 @@
           "team": "DAL",
           "points": 60,
           "rank": 12,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480018",
@@ -2598,7 +2910,8 @@
           "team": "MTL",
           "points": 59,
           "rank": 13,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 5
         },
         {
           "playerId": "8478398",
@@ -2606,7 +2919,8 @@
           "team": "WPG",
           "points": 58,
           "rank": 14,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 2
         },
         {
           "playerId": "8482078",
@@ -2614,7 +2928,8 @@
           "team": "DET",
           "points": 58,
           "rank": 15,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 5
         },
         {
           "playerId": "8471675",
@@ -2622,7 +2937,8 @@
           "team": "PIT",
           "points": 57,
           "rank": 16,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8482740",
@@ -2630,7 +2946,8 @@
           "team": "DAL",
           "points": 56,
           "rank": 17,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478550",
@@ -2638,7 +2955,8 @@
           "team": "NYR",
           "points": 56,
           "rank": 18,
-          "rankDelta": -4
+          "rankDelta": -4,
+          "pointsDelta": 2
         },
         {
           "playerId": "8480069",
@@ -2646,7 +2964,8 @@
           "team": "COL",
           "points": 56,
           "rank": 19,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478460",
@@ -2654,7 +2973,8 @@
           "team": "CBJ",
           "points": 55,
           "rank": 20,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 3
         }
       ]
     },
@@ -2668,7 +2988,8 @@
           "team": "EDM",
           "points": 95,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477492",
@@ -2676,7 +2997,8 @@
           "team": "COL",
           "points": 91,
           "rank": 2,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8476453",
@@ -2684,7 +3006,8 @@
           "team": "TBL",
           "points": 86,
           "rank": 3,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 8
         },
         {
           "playerId": "8484801",
@@ -2692,7 +3015,8 @@
           "team": "SJS",
           "points": 79,
           "rank": 4,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477934",
@@ -2700,7 +3024,8 @@
           "team": "EDM",
           "points": 78,
           "rank": 5,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 8
         },
         {
           "playerId": "8477956",
@@ -2708,7 +3033,8 @@
           "team": "BOS",
           "points": 70,
           "rank": 6,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 6
         },
         {
           "playerId": "8478864",
@@ -2716,7 +3042,8 @@
           "team": "MIN",
           "points": 67,
           "rank": 7,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478420",
@@ -2724,7 +3051,8 @@
           "team": "DAL",
           "points": 66,
           "rank": 8,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8476460",
@@ -2732,7 +3060,8 @@
           "team": "WPG",
           "points": 65,
           "rank": 9,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478403",
@@ -2740,7 +3069,8 @@
           "team": "VGK",
           "points": 64,
           "rank": 10,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480018",
@@ -2748,7 +3078,8 @@
           "team": "MTL",
           "points": 64,
           "rank": 11,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480027",
@@ -2756,7 +3087,8 @@
           "team": "DAL",
           "points": 63,
           "rank": 12,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478398",
@@ -2764,7 +3096,8 @@
           "team": "WPG",
           "points": 62,
           "rank": 13,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480039",
@@ -2772,7 +3105,8 @@
           "team": "COL",
           "points": 62,
           "rank": 14,
-          "rankDelta": -5
+          "rankDelta": -5,
+          "pointsDelta": 0
         },
         {
           "playerId": "8478460",
@@ -2780,7 +3114,8 @@
           "team": "CBJ",
           "points": 60,
           "rank": 15,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 5
         },
         {
           "playerId": "8480803",
@@ -2788,7 +3123,8 @@
           "team": "EDM",
           "points": 60,
           "rank": 16,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 5
         },
         {
           "playerId": "8482740",
@@ -2796,7 +3132,8 @@
           "team": "DAL",
           "points": 59,
           "rank": 17,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8471675",
@@ -2804,7 +3141,8 @@
           "team": "PIT",
           "points": 58,
           "rank": 18,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 1
         },
         {
           "playerId": "8482078",
@@ -2812,7 +3150,8 @@
           "team": "DET",
           "points": 58,
           "rank": 19,
-          "rankDelta": -4
+          "rankDelta": -4,
+          "pointsDelta": 0
         },
         {
           "playerId": "8481540",
@@ -2820,7 +3159,8 @@
           "team": "MTL",
           "points": 57,
           "rank": 20,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 4
         }
       ]
     },
@@ -2834,7 +3174,8 @@
           "team": "EDM",
           "points": 96,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 1
         },
         {
           "playerId": "8477492",
@@ -2842,7 +3183,8 @@
           "team": "COL",
           "points": 93,
           "rank": 2,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 2
         },
         {
           "playerId": "8476453",
@@ -2850,7 +3192,8 @@
           "team": "TBL",
           "points": 91,
           "rank": 3,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 5
         },
         {
           "playerId": "8484801",
@@ -2858,7 +3201,8 @@
           "team": "SJS",
           "points": 81,
           "rank": 4,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 2
         },
         {
           "playerId": "8477934",
@@ -2866,7 +3210,8 @@
           "team": "EDM",
           "points": 80,
           "rank": 5,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 2
         },
         {
           "playerId": "8477956",
@@ -2874,7 +3219,8 @@
           "team": "BOS",
           "points": 71,
           "rank": 6,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 1
         },
         {
           "playerId": "8478864",
@@ -2882,7 +3228,8 @@
           "team": "MIN",
           "points": 70,
           "rank": 7,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478420",
@@ -2890,7 +3237,8 @@
           "team": "DAL",
           "points": 69,
           "rank": 8,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8476460",
@@ -2898,7 +3246,8 @@
           "team": "WPG",
           "points": 68,
           "rank": 9,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478403",
@@ -2906,7 +3255,8 @@
           "team": "VGK",
           "points": 68,
           "rank": 10,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480027",
@@ -2914,7 +3264,8 @@
           "team": "DAL",
           "points": 66,
           "rank": 11,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480018",
@@ -2922,7 +3273,8 @@
           "team": "MTL",
           "points": 65,
           "rank": 12,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 1
         },
         {
           "playerId": "8478398",
@@ -2930,7 +3282,8 @@
           "team": "WPG",
           "points": 64,
           "rank": 13,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 2
         },
         {
           "playerId": "8480803",
@@ -2938,7 +3291,8 @@
           "team": "EDM",
           "points": 63,
           "rank": 14,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 3
         },
         {
           "playerId": "8481557",
@@ -2946,7 +3300,8 @@
           "team": "MIN",
           "points": 62,
           "rank": 15,
-          "rankDelta": 10
+          "rankDelta": 10,
+          "pointsDelta": 6
         },
         {
           "playerId": "8480039",
@@ -2954,7 +3309,8 @@
           "team": "COL",
           "points": 62,
           "rank": 16,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 0
         },
         {
           "playerId": "8478460",
@@ -2962,7 +3318,8 @@
           "team": "CBJ",
           "points": 62,
           "rank": 17,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 2
         },
         {
           "playerId": "8482116",
@@ -2970,7 +3327,8 @@
           "team": "OTT",
           "points": 61,
           "rank": 18,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 4
         },
         {
           "playerId": "8477404",
@@ -2978,7 +3336,8 @@
           "team": "TBL",
           "points": 60,
           "rank": 19,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 3
         },
         {
           "playerId": "8475913",
@@ -2986,7 +3345,8 @@
           "team": "VGK",
           "points": 60,
           "rank": 20,
-          "rankDelta": 10
+          "rankDelta": 10,
+          "pointsDelta": 5
         }
       ]
     },
@@ -3000,7 +3360,8 @@
           "team": "EDM",
           "points": 103,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 7
         },
         {
           "playerId": "8477492",
@@ -3008,7 +3369,8 @@
           "team": "COL",
           "points": 97,
           "rank": 2,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8476453",
@@ -3016,7 +3378,8 @@
           "team": "TBL",
           "points": 95,
           "rank": 3,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8477934",
@@ -3024,7 +3387,8 @@
           "team": "EDM",
           "points": 85,
           "rank": 4,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 5
         },
         {
           "playerId": "8484801",
@@ -3032,7 +3396,8 @@
           "team": "SJS",
           "points": 83,
           "rank": 5,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 2
         },
         {
           "playerId": "8478864",
@@ -3040,7 +3405,8 @@
           "team": "MIN",
           "points": 74,
           "rank": 6,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8477956",
@@ -3048,7 +3414,8 @@
           "team": "BOS",
           "points": 72,
           "rank": 7,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 1
         },
         {
           "playerId": "8476460",
@@ -3056,7 +3423,8 @@
           "team": "WPG",
           "points": 70,
           "rank": 8,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 2
         },
         {
           "playerId": "8481557",
@@ -3064,7 +3432,8 @@
           "team": "MIN",
           "points": 69,
           "rank": 9,
-          "rankDelta": 6
+          "rankDelta": 6,
+          "pointsDelta": 7
         },
         {
           "playerId": "8478420",
@@ -3072,7 +3441,8 @@
           "team": "DAL",
           "points": 69,
           "rank": 10,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 0
         },
         {
           "playerId": "8480803",
@@ -3080,7 +3450,8 @@
           "team": "EDM",
           "points": 69,
           "rank": 11,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 6
         },
         {
           "playerId": "8480027",
@@ -3088,7 +3459,8 @@
           "team": "DAL",
           "points": 68,
           "rank": 12,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 2
         },
         {
           "playerId": "8480039",
@@ -3096,7 +3468,8 @@
           "team": "COL",
           "points": 68,
           "rank": 13,
-          "rankDelta": 3
+          "rankDelta": 3,
+          "pointsDelta": 6
         },
         {
           "playerId": "8478403",
@@ -3104,7 +3477,8 @@
           "team": "VGK",
           "points": 68,
           "rank": 14,
-          "rankDelta": -4
+          "rankDelta": -4,
+          "pointsDelta": 0
         },
         {
           "playerId": "8480018",
@@ -3112,7 +3486,8 @@
           "team": "MTL",
           "points": 68,
           "rank": 15,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478398",
@@ -3120,7 +3495,8 @@
           "team": "WPG",
           "points": 67,
           "rank": 16,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478460",
@@ -3128,7 +3504,8 @@
           "team": "CBJ",
           "points": 65,
           "rank": 17,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8479420",
@@ -3136,7 +3513,8 @@
           "team": "BUF",
           "points": 63,
           "rank": 18,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 4
         },
         {
           "playerId": "8482740",
@@ -3144,7 +3522,8 @@
           "team": "DAL",
           "points": 63,
           "rank": 19,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 4
         },
         {
           "playerId": "8482116",
@@ -3152,7 +3531,8 @@
           "team": "OTT",
           "points": 63,
           "rank": 20,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 2
         }
       ]
     },
@@ -3166,7 +3546,8 @@
           "team": "EDM",
           "points": 108,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477492",
@@ -3174,7 +3555,8 @@
           "team": "COL",
           "points": 104,
           "rank": 2,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 7
         },
         {
           "playerId": "8476453",
@@ -3182,7 +3564,8 @@
           "team": "TBL",
           "points": 103,
           "rank": 3,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 8
         },
         {
           "playerId": "8477934",
@@ -3190,7 +3573,8 @@
           "team": "EDM",
           "points": 92,
           "rank": 4,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 7
         },
         {
           "playerId": "8484801",
@@ -3198,7 +3582,8 @@
           "team": "SJS",
           "points": 89,
           "rank": 5,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 6
         },
         {
           "playerId": "8476460",
@@ -3206,7 +3591,8 @@
           "team": "WPG",
           "points": 78,
           "rank": 6,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 8
         },
         {
           "playerId": "8478864",
@@ -3214,7 +3600,8 @@
           "team": "MIN",
           "points": 76,
           "rank": 7,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 2
         },
         {
           "playerId": "8480039",
@@ -3222,7 +3609,8 @@
           "team": "COL",
           "points": 76,
           "rank": 8,
-          "rankDelta": 5
+          "rankDelta": 5,
+          "pointsDelta": 8
         },
         {
           "playerId": "8477956",
@@ -3230,7 +3618,8 @@
           "team": "BOS",
           "points": 75,
           "rank": 9,
-          "rankDelta": -2
+          "rankDelta": -2,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480027",
@@ -3238,7 +3627,8 @@
           "team": "DAL",
           "points": 74,
           "rank": 10,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 6
         },
         {
           "playerId": "8480018",
@@ -3246,7 +3636,8 @@
           "team": "MTL",
           "points": 74,
           "rank": 11,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 6
         },
         {
           "playerId": "8480803",
@@ -3254,7 +3645,8 @@
           "team": "EDM",
           "points": 73,
           "rank": 12,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8481557",
@@ -3262,7 +3654,8 @@
           "team": "MIN",
           "points": 72,
           "rank": 13,
-          "rankDelta": -4
+          "rankDelta": -4,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478398",
@@ -3270,7 +3663,8 @@
           "team": "WPG",
           "points": 71,
           "rank": 14,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478403",
@@ -3278,7 +3672,8 @@
           "team": "VGK",
           "points": 71,
           "rank": 15,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8479420",
@@ -3286,7 +3681,8 @@
           "team": "BUF",
           "points": 70,
           "rank": 16,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 7
         },
         {
           "playerId": "8478420",
@@ -3294,7 +3690,8 @@
           "team": "DAL",
           "points": 69,
           "rank": 17,
-          "rankDelta": -7
+          "rankDelta": -7,
+          "pointsDelta": 0
         },
         {
           "playerId": "8482740",
@@ -3302,7 +3699,8 @@
           "team": "DAL",
           "points": 67,
           "rank": 18,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8482116",
@@ -3310,7 +3708,8 @@
           "team": "OTT",
           "points": 67,
           "rank": 19,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8477404",
@@ -3318,7 +3717,8 @@
           "team": "TBL",
           "points": 67,
           "rank": 20,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         }
       ]
     },
@@ -3332,7 +3732,8 @@
           "team": "EDM",
           "points": 114,
           "rank": 1,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 6
         },
         {
           "playerId": "8477492",
@@ -3340,7 +3741,8 @@
           "team": "COL",
           "points": 109,
           "rank": 2,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 5
         },
         {
           "playerId": "8476453",
@@ -3348,7 +3750,8 @@
           "team": "TBL",
           "points": 106,
           "rank": 3,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8477934",
@@ -3356,7 +3759,8 @@
           "team": "EDM",
           "points": 97,
           "rank": 4,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 5
         },
         {
           "playerId": "8484801",
@@ -3364,7 +3768,8 @@
           "team": "SJS",
           "points": 95,
           "rank": 5,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 6
         },
         {
           "playerId": "8476460",
@@ -3372,7 +3777,8 @@
           "team": "WPG",
           "points": 82,
           "rank": 6,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480039",
@@ -3380,7 +3786,8 @@
           "team": "COL",
           "points": 80,
           "rank": 7,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478864",
@@ -3388,7 +3795,8 @@
           "team": "MIN",
           "points": 79,
           "rank": 8,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8480027",
@@ -3396,7 +3804,8 @@
           "team": "DAL",
           "points": 79,
           "rank": 9,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477956",
@@ -3404,7 +3813,8 @@
           "team": "BOS",
           "points": 79,
           "rank": 10,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480018",
@@ -3412,7 +3822,8 @@
           "team": "MTL",
           "points": 78,
           "rank": 11,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8480803",
@@ -3420,7 +3831,8 @@
           "team": "EDM",
           "points": 77,
           "rank": 12,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8481557",
@@ -3428,7 +3840,8 @@
           "team": "MIN",
           "points": 75,
           "rank": 13,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478398",
@@ -3436,7 +3849,8 @@
           "team": "WPG",
           "points": 75,
           "rank": 14,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         },
         {
           "playerId": "8478403",
@@ -3444,7 +3858,8 @@
           "team": "VGK",
           "points": 74,
           "rank": 15,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 3
         },
         {
           "playerId": "8482740",
@@ -3452,7 +3867,8 @@
           "team": "DAL",
           "points": 73,
           "rank": 16,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 6
         },
         {
           "playerId": "8479420",
@@ -3460,7 +3876,8 @@
           "team": "BUF",
           "points": 70,
           "rank": 17,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 0
         },
         {
           "playerId": "8482116",
@@ -3468,7 +3885,8 @@
           "team": "OTT",
           "points": 70,
           "rank": 18,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8477404",
@@ -3476,7 +3894,8 @@
           "team": "TBL",
           "points": 69,
           "rank": 19,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 2
         },
         {
           "playerId": "8478550",
@@ -3484,7 +3903,8 @@
           "team": "LAK",
           "points": 69,
           "rank": 20,
-          "rankDelta": 9
+          "rankDelta": 9,
+          "pointsDelta": 6
         }
       ]
     },
@@ -3498,7 +3918,8 @@
           "team": "TBL",
           "points": 118,
           "rank": 1,
-          "rankDelta": 2
+          "rankDelta": 2,
+          "pointsDelta": 12
         },
         {
           "playerId": "8478402",
@@ -3506,7 +3927,8 @@
           "team": "EDM",
           "points": 116,
           "rank": 2,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 2
         },
         {
           "playerId": "8477492",
@@ -3514,7 +3936,8 @@
           "team": "COL",
           "points": 114,
           "rank": 3,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 5
         },
         {
           "playerId": "8477934",
@@ -3522,7 +3945,8 @@
           "team": "EDM",
           "points": 97,
           "rank": 4,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 0
         },
         {
           "playerId": "8484801",
@@ -3530,7 +3954,8 @@
           "team": "SJS",
           "points": 96,
           "rank": 5,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 1
         },
         {
           "playerId": "8477956",
@@ -3538,7 +3963,8 @@
           "team": "BOS",
           "points": 86,
           "rank": 6,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 7
         },
         {
           "playerId": "8480018",
@@ -3546,7 +3972,8 @@
           "team": "MTL",
           "points": 85,
           "rank": 7,
-          "rankDelta": 4
+          "rankDelta": 4,
+          "pointsDelta": 7
         },
         {
           "playerId": "8480039",
@@ -3554,7 +3981,8 @@
           "team": "COL",
           "points": 84,
           "rank": 8,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 4
         },
         {
           "playerId": "8476460",
@@ -3562,7 +3990,8 @@
           "team": "WPG",
           "points": 83,
           "rank": 9,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 1
         },
         {
           "playerId": "8480027",
@@ -3570,7 +3999,8 @@
           "team": "DAL",
           "points": 82,
           "rank": 10,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8478864",
@@ -3578,7 +4008,8 @@
           "team": "MIN",
           "points": 80,
           "rank": 11,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 1
         },
         {
           "playerId": "8480803",
@@ -3586,7 +4017,8 @@
           "team": "EDM",
           "points": 79,
           "rank": 12,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 2
         },
         {
           "playerId": "8478398",
@@ -3594,7 +4026,8 @@
           "team": "WPG",
           "points": 78,
           "rank": 13,
-          "rankDelta": 1
+          "rankDelta": 1,
+          "pointsDelta": 3
         },
         {
           "playerId": "8481557",
@@ -3602,7 +4035,8 @@
           "team": "MIN",
           "points": 75,
           "rank": 14,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 0
         },
         {
           "playerId": "8478460",
@@ -3610,7 +4044,8 @@
           "team": "CBJ",
           "points": 75,
           "rank": 15,
-          "rankDelta": 9
+          "rankDelta": 9,
+          "pointsDelta": 7
         },
         {
           "playerId": "8481540",
@@ -3618,7 +4053,8 @@
           "team": "MTL",
           "points": 74,
           "rank": 16,
-          "rankDelta": 12
+          "rankDelta": 12,
+          "pointsDelta": 8
         },
         {
           "playerId": "8482740",
@@ -3626,7 +4062,8 @@
           "team": "DAL",
           "points": 74,
           "rank": 17,
-          "rankDelta": -1
+          "rankDelta": -1,
+          "pointsDelta": 1
         },
         {
           "playerId": "8478403",
@@ -3634,7 +4071,8 @@
           "team": "VGK",
           "points": 74,
           "rank": 18,
-          "rankDelta": -3
+          "rankDelta": -3,
+          "pointsDelta": 0
         },
         {
           "playerId": "8479337",
@@ -3642,7 +4080,8 @@
           "team": "DET",
           "points": 73,
           "rank": 19,
-          "rankDelta": 10
+          "rankDelta": 10,
+          "pointsDelta": 7
         },
         {
           "playerId": "8478550",
@@ -3650,7 +4089,8 @@
           "team": "LAK",
           "points": 73,
           "rank": 20,
-          "rankDelta": 0
+          "rankDelta": 0,
+          "pointsDelta": 4
         }
       ]
     }

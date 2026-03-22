@@ -37,6 +37,7 @@ function parseSeasonTimeline(raw: unknown): SeasonTimeline {
         throw new Error(`weeks[${i}].players[${j}] must be an object`)
       }
       const rankDelta = p.rankDelta
+      const pointsDelta = p.pointsDelta
       return {
         playerId: String(p.playerId),
         name: String(p.name),
@@ -47,10 +48,30 @@ function parseSeasonTimeline(raw: unknown): SeasonTimeline {
           rankDelta === null || rankDelta === undefined
             ? null
             : Number(rankDelta),
+        pointsDelta:
+          pointsDelta === null || pointsDelta === undefined
+            ? null
+            : Number(pointsDelta),
       }
     })
     return { isoWeek, label: weekLabel, players: parsedPlayers }
   })
+
+  for (let wi = 1; wi < parsedWeeks.length; wi++) {
+    const prev = parsedWeeks[wi - 1]
+    const prevPts = new Map(prev.players.map((p) => [p.playerId, p.points]))
+    const w = parsedWeeks[wi]
+    w.players = w.players.map((p) => {
+      if (p.pointsDelta != null) {
+        return p
+      }
+      const before = prevPts.get(p.playerId)
+      if (before === undefined) {
+        return p
+      }
+      return { ...p, pointsDelta: p.points - before }
+    })
+  }
 
   return { seasonId, label, weeks: parsedWeeks }
 }

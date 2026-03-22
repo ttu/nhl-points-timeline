@@ -20,6 +20,17 @@ function deltaClass(delta: number | null): string {
   return 'text-negative'
 }
 
+function formatPointsDelta(delta: number | null): string {
+  if (delta === null) return '—'
+  return String(delta)
+}
+
+function pointsDeltaClass(delta: number | null): string {
+  if (delta === null) return 'text-dim'
+  if (delta === 0) return 'text-muted'
+  return 'text-positive'
+}
+
 function WeekControls(props: {
   weekIndex: number
   weekCount: number
@@ -166,9 +177,9 @@ function TimelineTransport(props: {
   )
 }
 
-/** Team is `auto` (content-sized); only Player uses `1fr` — two equal `1fr` cols were stretching Team and leaving a gap before Pts. */
+/** Team is `auto` (content-sized); only Player uses `1fr` — two equal `1fr` cols were stretching Team and leaving a gap before Pts. +wk column is sm+ only. */
 const ROW_GRID =
-  'grid grid-cols-[2.25rem_minmax(0,1fr)_auto_3.5rem_5.5rem] items-center gap-x-2 px-3 text-sm sm:gap-x-3'
+  'grid grid-cols-[2.25rem_minmax(0,1fr)_auto_3.5rem_5.5rem] sm:grid-cols-[2.25rem_minmax(0,1fr)_auto_3.5rem_3.5rem_5.5rem] items-center gap-x-2 px-3 text-sm sm:gap-x-3'
 
 const ROW_SPRING = { type: 'spring' as const, stiffness: 380, damping: 32, mass: 0.85 }
 
@@ -193,8 +204,15 @@ function LeaderboardTable(props: { snapshot: WeekSnapshot | undefined }) {
           <div role="columnheader" className="text-right">
             Pts
           </div>
+          <div
+            role="columnheader"
+            className="hidden text-right sm:block"
+            title="Points gained since the previous calendar week"
+          >
+            +wk
+          </div>
           <div role="columnheader" className="text-right">
-            vs prev week
+            Rank Δ
           </div>
         </div>
         <div role="rowgroup" className="relative">
@@ -224,6 +242,12 @@ function LeaderboardTable(props: { snapshot: WeekSnapshot | undefined }) {
                 className="text-right font-mono-ui tabular-nums text-text"
               >
                 {row.points}
+              </div>
+              <div
+                role="cell"
+                className={`hidden text-right font-mono-ui text-sm tabular-nums sm:block ${pointsDeltaClass(row.pointsDelta)}`}
+              >
+                {formatPointsDelta(row.pointsDelta)}
               </div>
               <div
                 role="cell"
@@ -331,8 +355,8 @@ function App() {
           {timeline?.label ?? 'Timeline'}
         </h1>
         <p className="max-w-prose text-sm leading-relaxed text-muted">
-          Step backward or forward by ISO calendar week. The last column is global rank
-          change vs the previous week.
+          Step backward or forward by ISO calendar week. On wider screens, +wk shows points gained since the prior
+          week; Rank Δ is global rank change vs last week (▲ moved up).
         </p>
         <div className="flex flex-col gap-2 pt-1 sm:max-w-md sm:flex-row sm:items-center sm:justify-between sm:gap-4">
           <label

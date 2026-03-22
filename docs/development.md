@@ -15,12 +15,15 @@
 | `npm run build` | Typecheck + production bundle to `dist/` |
 | `npm run preview` | Serve the production build locally |
 | `npm run lint` | ESLint |
-| `npm run build:timeline` | Regenerate `public/data/<season>-regular.json` from the NHL API |
+| `npm run build:timeline` | Regenerate **`20252026-regular.json`** (default `NHL_SEASON`) |
+| `npm run build:timeline:2425` | Regenerate **`20242025-regular.json`** |
+| `npm run build:timeline:2526` | Regenerate **`20252026-regular.json`** (same default, explicit) |
+| `npm run build:timeline:all` | Regenerate **both** season files sequentially |
 
 ## Regenerating season data
 
-1. Run `npm run build:timeline` (or `npx tsx scripts/build-season-timeline.ts`).
-2. Wait for completion (full season is ~1,300 boxscore requests; **~10 minutes** is normal).
+1. Run the script for the file you need (see table above). `npm run build:timeline` **only** updates 2025–26 unless you set `NHL_SEASON` or use `build:timeline:2425`.
+2. Wait for completion (full season is ~1,300 boxscore requests; **~10 minutes** per season is normal).
 3. Commit updated JSON if you want the site to ship new numbers.
 
 Environment variables are documented in [data.md](./data.md).
